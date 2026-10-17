@@ -1,105 +1,133 @@
-# SARP AI Pro
-## Digital Intelligence System for Student Affairs & Registration
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/refs/heads/main/SARP_AI_ICON.png" alt="SARP AI Pro Official Icon" width="180">
+</p>
 
-### نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل
+<h1 align="center">SARP AI Pro</h1>
 
-**Digital Transformation • Digital Intelligence • Artificial Intelligence**
+<h3 align="center">نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</h3>
 
-**التحول الرقمي • الذكاء الرقمي • الذكاء الاصطناعي**
+<p align="center">
+  <strong>Digital Intelligence System for Student Affairs & Registration</strong>
+</p>
+
+<p align="center">
+  Digital Transformation • Digital Intelligence • Artificial Intelligence
+</p>
+
+<p align="center">
+  التحول الرقمي • الذكاء الرقمي • الذكاء الاصطناعي
+</p>
 
 ---
 
-## 📌 1. About the System | نبذة عن النظام
+# 🎓 About SARP AI Pro | نبذة عن النظام
 
-### English
+## English
 
-SARP AI Pro is a digital intelligence system designed to modernize student affairs and registration management in higher education institutions.
+SARP AI Pro is a digital intelligence system developed to modernize student affairs and registration management in higher education institutions.
 
-The system combines administrative automation, intelligent algorithms, structured data processing, statistical analysis, and digital document management to improve the efficiency and reliability of academic and administrative operations.
+The system combines administrative automation, intelligent algorithms, structured data processing, statistical analysis, and digital document management to improve the efficiency and organization of academic and administrative operations.
 
-SARP AI Pro focuses on transforming traditional paper-based workflows into organized digital processes, reducing repetitive manual work, improving data consistency, and facilitating access to student information, reports, and academic documents.
+SARP AI Pro aims to transform traditional paper-based procedures into organized digital workflows, reduce repetitive manual work, improve data consistency, and facilitate access to student records, reports, and academic documents.
 
-### العربية
+## العربية
 
 سارب SARP AI Pro هو نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل في مؤسسات التعليم العالي.
 
-يجمع النظام بين الأتمتة الإدارية والخوارزميات الذكية ومعالجة البيانات والتحليل الإحصائي والإدارة الرقمية للوثائق، بهدف تطوير كفاءة العمل الأكاديمي والإداري وتحسين تنظيم المعلومات ودقتها.
+يجمع النظام بين الأتمتة الإدارية والخوارزميات الذكية ومعالجة البيانات والتحليل الإحصائي والإدارة الرقمية للوثائق، بهدف تطوير كفاءة العمل الأكاديمي والإداري وتحسين تنظيم المعلومات.
 
-يركز النظام على تحويل الإجراءات الورقية التقليدية إلى عمليات رقمية منظمة، وتقليل العمل اليدوي المتكرر، وتحسين اتساق البيانات، وتسهيل الوصول إلى معلومات الطلبة والتقارير والوثائق الأكاديمية.
+يسعى النظام إلى تحويل الإجراءات الورقية التقليدية إلى عمليات رقمية منظمة، وتقليل العمل اليدوي المتكرر، وتحسين اتساق البيانات، وتسهيل الوصول إلى سجلات الطلبة والتقارير والوثائق الأكاديمية.
 
 ---
 
-## 🎯 2. Vision and Mission | الرؤية والرسالة
+# 🎯 Vision & Mission | الرؤية والرسالة
 
-### Vision | الرؤية
+## Vision | الرؤية
 
 To advance digital transformation in higher education through intelligent administrative systems, organized academic data, and innovative digital solutions.
 
 الارتقاء بالتحول الرقمي في التعليم العالي من خلال الأنظمة الإدارية الذكية، وتنظيم البيانات الأكاديمية، وتطوير الحلول الرقمية المبتكرة.
 
-### Mission | الرسالة
+## Mission | الرسالة
 
-To provide an integrated digital environment that supports student affairs and registration, improves administrative workflows, facilitates statistical reporting, and enhances the management of academic records and documents.
+To provide an integrated digital environment that supports student affairs and registration, improves administrative workflows, facilitates statistical reporting, and enhances academic data management.
 
-توفير بيئة رقمية متكاملة تدعم أعمال شؤون الطلبة والتسجيل، وتحسن الإجراءات الإدارية، وتسهل إعداد التقارير الإحصائية، وتطور إدارة السجلات والوثائق الأكاديمية.
-
----
-
-## 🧠 3. Artificial Intelligence & Digital Intelligence
-## الذكاء الاصطناعي والذكاء الرقمي
-
-SARP AI Pro incorporates intelligent algorithms and automated processing techniques to support specific student affairs and registration operations.
-
-يتضمن نظام SARP AI Pro خوارزميات ذكية وتقنيات معالجة آلية لدعم مجموعة من عمليات شؤون الطلبة والتسجيل.
-
-### Intelligent Capabilities | الإمكانات الذكية
-
-- **Student Statistics Intelligence**
-  - Algorithms for processing student statistics and identifying specific student categories, including accepted students who have not completed registration.
-  - خوارزميات لمعالجة إحصائيات الطلبة وتحديد فئات طلابية محددة، ومنها الطلبة المقبولون الذين لم يستكملوا إجراءات التسجيل.
-
-- **College Transfer Processing**
-  - Intelligent processing of student transfer information between colleges.
-  - معالجة بيانات انتقال الطلبة بين الكليات وفق إجراءات النظام.
-
-- **Student Status Analysis**
-  - Detailed processing and classification of student statuses.
-  - معالجة حالات الطلبة وتصنيفها وإعداد تفاصيلها.
-
-- **University Statistics**
-  - Processing academic data to generate university-level statistics and reports.
-  - معالجة البيانات الأكاديمية لإعداد الإحصائيات والتقارير الجامعية.
-
-- **Smart Grade and Study Data Processing**
-  - Automated processing of study grades and related academic information.
-  - المعالجة الآلية للدرجات الدراسية والمعلومات الأكاديمية المرتبطة بها.
-
-- **Intelligent Document Generation**
-  - Support for generating graduation documents and academic wall certificates in Arabic and English.
-  - دعم إعداد وثائق التخرج والشهادات الجدارية الأكاديمية باللغتين العربية والإنجليزية.
-
-- **Smart Violation Search**
-  - Intelligent search capabilities for locating relevant violation records.
-  - إمكانات بحث ذكية للوصول إلى سجلات المخالفات ذات الصلة.
-
-- **Compound Name Processing**
-  - Algorithms for correcting and standardizing compound names.
-  - خوارزميات لمعالجة الأسماء المركبة وتصحيحها وتوحيد تنسيقها.
-
-- **Smart Database Management**
-  - Automated database generation, correction, organization, and data consistency processing.
-  - إنشاء قواعد البيانات وتصحيحها وتنظيمها ومعالجة اتساق البيانات آلياً.
-
-**Technical note:** The term Artificial Intelligence in this project describes the intelligent algorithms and automated processing implemented in the system. Specific machine-learning models or neural networks should only be documented when their implementation has been verified.
-
-**ملاحظة تقنية:** يشير مصطلح الذكاء الاصطناعي في هذا المشروع إلى الخوارزميات الذكية وعمليات المعالجة الآلية المطبقة داخل النظام. ولا تُنسب إليه نماذج تعلم آلي أو شبكات عصبية إلا بعد التحقق من تنفيذها الفعلي.
+توفير بيئة رقمية متكاملة تدعم أعمال شؤون الطلبة والتسجيل، وتحسن الإجراءات الإدارية، وتسهل إعداد التقارير الإحصائية، وتطور إدارة البيانات الأكاديمية.
 
 ---
 
-## ⚙️ 4. Core Features | المميزات الأساسية
+# 🧠 Artificial Intelligence & Digital Intelligence
+# الذكاء الاصطناعي والذكاء الرقمي
 
-### Student Affairs & Registration
-### شؤون الطلبة والتسجيل
+SARP AI Pro incorporates intelligent algorithms and automated processing techniques to support specific academic and administrative operations.
+
+يتضمن نظام SARP AI Pro خوارزميات ذكية وتقنيات معالجة آلية لدعم مجموعة من العمليات الأكاديمية والإدارية.
+
+## Intelligent Capabilities | الإمكانات الذكية
+
+### 1. Student Statistics Intelligence | ذكاء إحصائيات الطلبة
+
+Processing student statistics and identifying specific student categories, including accepted students who have not completed registration.
+
+معالجة إحصائيات الطلبة وتحديد فئات طلابية محددة، ومنها الطلبة المقبولون الذين لم يستكملوا إجراءات التسجيل.
+
+### 2. College Transfer Processing | معالجة انتقال الطلبة
+
+Processing student transfer information between colleges according to the system's supported procedures.
+
+معالجة معلومات انتقال الطلبة بين الكليات وفق الإجراءات التي يدعمها النظام.
+
+### 3. Student Status Analysis | تحليل حالات الطلبة
+
+Processing and classifying student statuses to support academic administration.
+
+معالجة حالات الطلبة وتصنيفها لدعم العمل الإداري والأكاديمي.
+
+### 4. University Statistics | الإحصائيات الجامعية
+
+Processing academic data to prepare statistical reports and summaries.
+
+معالجة البيانات الأكاديمية لإعداد التقارير والملخصات الإحصائية.
+
+### 5. Grade and Study Data Processing | معالجة الدرجات والبيانات الدراسية
+
+Automating supported operations involving grades and related academic information.
+
+أتمتة العمليات المدعومة المتعلقة بالدرجات والمعلومات الدراسية.
+
+### 6. Digital Document Generation | إنشاء الوثائق الرقمية
+
+Supporting the preparation of graduation documents, academic certificates, and related outputs in Arabic and English where supported.
+
+دعم إعداد وثائق التخرج والشهادات الأكاديمية والمخرجات ذات الصلة باللغتين العربية والإنجليزية، بحسب الوظائف المدعومة.
+
+### 7. Intelligent Violation Search | البحث الذكي عن المخالفات
+
+Supporting searches for relevant violation records using the system's implemented search procedures.
+
+دعم البحث عن سجلات المخالفات ذات الصلة باستخدام آليات البحث المطبقة في النظام.
+
+### 8. Compound Name Processing | معالجة الأسماء المركبة
+
+Applying algorithms to correct and standardize compound names.
+
+تطبيق خوارزميات لمعالجة الأسماء المركبة وتصحيحها وتوحيد تنسيقها.
+
+### 9. Database Management | إدارة قواعد البيانات
+
+Supporting database creation, correction, organization, and consistency processing through automated operations.
+
+دعم إنشاء قواعد البيانات وتصحيحها وتنظيمها ومعالجة اتساق البيانات من خلال العمليات الآلية.
+
+> **Technical note:** This documentation describes intelligent algorithms and automated processing. Specific machine-learning models, neural networks, or generative AI integrations should only be claimed when verified in the source code.
+>
+> **ملاحظة تقنية:** يصف هذا التوثيق الخوارزميات الذكية وعمليات المعالجة الآلية. ولا تُنسب إلى النظام نماذج تعلم آلي أو شبكات عصبية أو تكاملات مع الذكاء الاصطناعي التوليدي إلا بعد التحقق من وجودها في الكود المصدري.
+
+---
+
+# ⚙️ Core Features | المميزات الأساسية
+
+## Student Affairs & Registration | شؤون الطلبة والتسجيل
 
 - Student information management.
 - Student registration workflows.
@@ -110,32 +138,29 @@ SARP AI Pro incorporates intelligent algorithms and automated processing techniq
 - معالجة حالات الطلبة.
 - معالجة معلومات انتقال الطلبة.
 
-### Reports & Statistics
-### التقارير والإحصائيات
+## Reports & Statistics | التقارير والإحصائيات
 
 - Student statistics processing.
 - University statistical reports.
 - Academic data summaries.
-- Classification of student categories.
+- Student category classification.
 - معالجة إحصائيات الطلبة.
 - إعداد التقارير الإحصائية الجامعية.
 - تلخيص البيانات الأكاديمية.
 - تصنيف الفئات الطلابية.
 
-### Digital Documents
-### الوثائق الرقمية
+## Digital Documents | الوثائق الرقمية
 
 - Academic document preparation.
 - Graduation document generation.
-- Arabic and English document support.
+- Support for Arabic and English documents where implemented.
 - Organized digital record management.
 - إعداد الوثائق الأكاديمية.
 - إنشاء وثائق التخرج.
-- دعم الوثائق العربية والإنجليزية.
+- دعم الوثائق العربية والإنجليزية بحسب الوظائف المطبقة.
 - تنظيم السجلات الرقمية.
 
-### Data Quality
-### جودة البيانات
+## Data Quality | جودة البيانات
 
 - Compound name correction.
 - Database organization.
@@ -148,14 +173,13 @@ SARP AI Pro incorporates intelligent algorithms and automated processing techniq
 
 ---
 
-## 🔄 5. Digital Transformation
-## التحول الرقمي
+# 🔄 Digital Transformation | التحول الرقمي
 
-SARP AI Pro aims to reduce reliance on traditional paper-based procedures by supporting organized digital workflows and more efficient information management.
+SARP AI Pro aims to reduce reliance on traditional paper-based procedures by supporting organized digital workflows and efficient information management.
 
 يهدف SARP AI Pro إلى تقليل الاعتماد على الإجراءات الورقية التقليدية من خلال دعم سير العمل الرقمي المنظم وتحسين إدارة المعلومات.
 
-### From Paper to Digital | من الورق إلى الرقمنة
+## From Paper to Digital | من الورق إلى الرقمنة
 
 - Organized student records.
 - Faster access to information.
@@ -168,17 +192,15 @@ SARP AI Pro aims to reduce reliance on traditional paper-based procedures by sup
 - إجراءات إدارية منظمة.
 - تحسين إعداد التقارير الإحصائية.
 
-### Digital Outgoing Correspondence
-### الصادر الرقمي
+## Digital Outgoing Correspondence | الصادر الرقمي
 
-The digital transformation vision includes organizing outgoing correspondence records through electronic registration, sequential numbering, search, tracking, and structured retrieval.
+The digital transformation vision includes organizing outgoing correspondence records through electronic registration, sequential numbering, searching, tracking, and structured retrieval where supported.
 
-يشمل توجه التحول الرقمي تنظيم سجلات الصادر من خلال التسجيل الإلكتروني، والتسلسل العددي، والبحث، والمتابعة، واسترجاع السجلات بطريقة منظمة.
+يشمل توجه التحول الرقمي تنظيم سجلات الصادر من خلال التسجيل الإلكتروني والتسلسل العددي والبحث والمتابعة واسترجاع السجلات بطريقة منظمة، بحسب الوظائف المطبقة.
 
 ---
 
-## 🔐 6. Data Management & Reliability
-## إدارة البيانات والاعتمادية
+# 🔐 Data Management & Reliability | إدارة البيانات والاعتمادية
 
 Reliable student information is essential for academic and administrative operations.
 
@@ -188,15 +210,15 @@ SARP AI Pro emphasizes structured data management, database organization, consis
 
 يركز SARP AI Pro على تنظيم البيانات وقواعد المعلومات والتحقق من اتساقها ومعالجة المعلومات بطريقة منظمة.
 
-**Note:** Security capabilities should be described according to the protection mechanisms actually implemented in the application and its operating environment.
+Security and data protection capabilities depend on the protection mechanisms actually implemented in the application and its operating environment.
 
-**ملاحظة:** يجب وصف إمكانات الأمان وفق آليات الحماية المطبقة فعلياً في البرنامج وبيئة تشغيله.
+تعتمد إمكانات الأمان وحماية البيانات على آليات الحماية المطبقة فعلياً في البرنامج وبيئة تشغيله.
 
 ---
 
-## 🖥️ 7. Technology | التقنيات المستخدمة
+# 🖥️ Technology | التقنيات المستخدمة
 
-### English
+## English
 
 SARP AI Pro is developed using Microsoft Excel VBA and is designed to support student affairs and registration workflows in its intended operating environment.
 
@@ -209,7 +231,7 @@ Development priorities include:
 - User interface improvements.
 - Administrative workflow automation.
 
-### العربية
+## العربية
 
 تم تطوير SARP AI Pro باستخدام Microsoft Excel VBA، وصُمم لدعم إجراءات شؤون الطلبة والتسجيل ضمن بيئة التشغيل المستهدفة.
 
@@ -224,12 +246,12 @@ Development priorities include:
 
 ---
 
-## 📦 8. System Information | معلومات النظام
+# 📦 System Information | معلومات النظام
 
 | Property | Details |
 |---|---|
 | Product Name | SARP AI Pro |
-| Current Documented Version | v26.6.6.6 |
+| Documented Version | v26.6.6.6 |
 | System Domain | Student Affairs & Registration |
 | Sector | Higher Education |
 | Development Technology | Microsoft Excel VBA |
@@ -239,37 +261,28 @@ Development priorities include:
 
 ---
 
-## 📚 9. Documentation | التوثيق
+# 📚 Documentation | التوثيق
 
-This Wiki provides a central location for documenting SARP AI Pro.
+This Wiki provides a central location for documenting SARP AI Pro, its capabilities, usage, technical implementation, and development history.
 
-تُعد هذه الموسوعة مرجعاً مركزياً لتوثيق نظام SARP AI Pro.
+تُعد هذه الموسوعة مرجعاً مركزياً لتوثيق نظام SARP AI Pro وإمكاناته وطريقة استخدامه وبنيته التقنية وسجل تطويره.
 
-Planned documentation sections include:
+## Planned Documentation Pages | صفحات التوثيق
 
-- **Features:** Detailed system capabilities.
-- **Installation:** Installation and setup instructions.
-- **User Guide:** Operating procedures and usage instructions.
-- **AI Algorithms:** Documentation of implemented intelligent algorithms.
-- **Data Management:** Database and data-processing procedures.
-- **Version History:** Release notes and changes.
-- **FAQ:** Frequently asked questions.
-- **Troubleshooting:** Technical issues and solutions.
-
-تشمل أقسام التوثيق المخطط لها:
-
-- **المميزات:** شرح إمكانات النظام بالتفصيل.
-- **التثبيت:** تعليمات التثبيت والإعداد.
-- **دليل المستخدم:** إجراءات التشغيل وطريقة الاستخدام.
-- **خوارزميات الذكاء الاصطناعي:** توثيق الخوارزميات الذكية المطبقة.
-- **إدارة البيانات:** إجراءات قواعد البيانات ومعالجة المعلومات.
-- **سجل الإصدارات:** التحديثات والتغييرات.
-- **الأسئلة الشائعة:** إجابات عن الأسئلة المتكررة.
-- **معالجة المشكلات:** المشكلات التقنية وحلولها.
+- **Features** — Detailed system capabilities.
+- **AI-Algorithms** — Implemented intelligent algorithms.
+- **Student-Affairs** — Student affairs and registration.
+- **Reports-and-Statistics** — Reports and statistical processing.
+- **Digital-Documents** — Documents and certificates.
+- **Installation** — Installation and setup.
+- **User-Guide** — Operating procedures and instructions.
+- **Version-History** — Release notes and changes.
+- **FAQ** — Frequently asked questions.
+- **Troubleshooting** — Technical issues and solutions.
 
 ---
 
-## 🚀 10. Continuous Development | التطوير المستمر
+# 🚀 Continuous Development | التطوير المستمر
 
 SARP AI Pro follows a continuous improvement approach focused on compatibility, performance, data quality, usability, and the development of intelligent administrative capabilities.
 
@@ -277,20 +290,46 @@ SARP AI Pro follows a continuous improvement approach focused on compatibility, 
 
 ---
 
-## 🏷️ 11. Project Identity | هوية المشروع
+# 🏷️ Official Project Identity | الهوية الرسمية للمشروع
 
-**SARP AI Pro**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/refs/heads/main/SARP_AI_ICON.png" alt="SARP AI Pro Icon" width="100">
+</p>
 
-Digital Intelligence System for Student Affairs & Registration
+<h2 align="center">SARP AI Pro</h2>
 
-نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل
+<p align="center">
+  <strong>Digital Intelligence System for Student Affairs & Registration</strong>
+</p>
 
-**Digital Transformation • Digital Intelligence • Artificial Intelligence**
+<p align="center">
+  <strong>نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</strong>
+</p>
 
-**التحول الرقمي • الذكاء الرقمي • الذكاء الاصطناعي**
+<p align="center">
+  Digital Transformation • Digital Intelligence • Artificial Intelligence
+</p>
+
+<p align="center">
+  التحول الرقمي • الذكاء الرقمي • الذكاء الاصطناعي
+</p>
 
 ---
 
-*© SARP AI Pro — Student Affairs & Registration.*
+<p align="center">
+  <strong>SARP AI Pro — Student Affairs & Registration</strong>
+</p>
+
+<p align="center">
+  Digital Transformation • Digital Intelligence • Artificial Intelligence
+</p>
+
+<p align="center">
+  © SARP AI Pro
+</p>
+
+---
 
 *This documentation describes the system's intended purpose and documented capabilities. Specific features and technical implementations should be verified against the corresponding source code and release.*
+
+*يوضح هذا التوثيق أهداف النظام وإمكاناته الموثقة، وينبغي التحقق من الوظائف والتفاصيل التقنية بالرجوع إلى الكود المصدري والإصدار المعني.*
