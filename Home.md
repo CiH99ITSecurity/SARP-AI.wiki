@@ -216,33 +216,31 @@ Security and data protection capabilities depend on the protection mechanisms ac
 
 ---
 
-# 🖥️ Technology | التقنيات المستخدمة
+# 🖥️ Technology Stack | التقنيات المستخدمة
 
 ## English
 
-SARP AI Pro is developed using Microsoft Excel VBA and is designed to support student affairs and registration workflows in its intended operating environment.
+SARP AI Pro uses a combination of programming technologies to support application development, automation, data processing, and intelligent digital solutions.
 
-Development priorities include:
+### Programming Languages
 
-- Compatibility with the intended Microsoft Office environment.
-- Performance optimization.
-- Automated data processing.
-- Structured database operations.
-- User interface improvements.
-- Administrative workflow automation.
+- **C#** — Application development and software integration.
+- **Python** — Intelligent processing, automation, and data analysis.
+- **Visual Basic** — Application logic, automation, and integration with supported Microsoft technologies.
+
+The technologies used in each component depend on its implementation and integration requirements.
 
 ## العربية
 
-تم تطوير SARP AI Pro باستخدام Microsoft Excel VBA، وصُمم لدعم إجراءات شؤون الطلبة والتسجيل ضمن بيئة التشغيل المستهدفة.
+يعتمد SARP AI Pro على مجموعة من تقنيات البرمجة لتطوير التطبيقات، وأتمتة الإجراءات، ومعالجة البيانات، وبناء الحلول الرقمية الذكية.
 
-تشمل أولويات التطوير:
+### لغات البرمجة
 
-- التوافق مع بيئة Microsoft Office المستهدفة.
-- تحسين الأداء.
-- معالجة البيانات آلياً.
-- تنظيم عمليات قواعد البيانات.
-- تحسين واجهات المستخدم.
-- أتمتة الإجراءات الإدارية.
+- **C# (سي شارب):** تطوير التطبيقات والتكامل البرمجي.
+- **Python (بايثون):** المعالجة الذكية وأتمتة المهام وتحليل البيانات.
+- **Visual Basic (فيجول بيسك):** تطوير منطق التطبيقات وأتمتة العمليات والتكامل مع تقنيات Microsoft المدعومة.
+
+تختلف استخدامات هذه التقنيات بحسب مكونات النظام وآلية تنفيذها ومتطلبات التكامل بينها.
 
 ---
 
@@ -254,7 +252,7 @@ Development priorities include:
 | Documented Version | v26.6.6.6 |
 | System Domain | Student Affairs & Registration |
 | Sector | Higher Education |
-| Development Technology | Microsoft Excel VBA |
+| Development Technologies | C#, Python, Visual Basic |
 | System Approach | Digital Transformation & Digital Intelligence |
 | Primary Language | Arabic |
 | Additional Language Support | English for supported documents and materials |
