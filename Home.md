@@ -312,14 +312,23 @@ SARP AI Pro follows a continuous improvement approach focused on compatibility, 
 
 ---
 
+---
+
 <p align="center">
-  <strong>SARP AI — From Traditional Registration to Digital Intelligence.</strong>
-  <br>
-  <strong>سارب — من التسجيل التقليدي إلى الذكاء الرقمي.</strong>
+  <img
+    src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png"
+    alt="الشعار الرسمي لنظام سارب | SARP AI Pro Official Logo"
+    width="300">
 </p>
 
 <p align="center">
-  © SARP AI Pro
+  <strong>سارب — من التسجيل التقليدي إلى الذكاء الرقمي.</strong>
+  <br>
+  <strong>SARP AI — From Traditional Registration to Digital Intelligence.</strong>
+</p>
+
+<p align="center">
+  © SARP AI Pro — All Rights Reserved
 </p>
 
 ---
