@@ -284,6 +284,7 @@ This Wiki provides a central location for documenting SARP AI Pro, its capabilit
 - **Version-History** — Release notes and changes.
 - **FAQ** — Frequently asked questions.
 - **Troubleshooting** — Technical issues and solutions.
+- **[Digital-Transformation](Digital-Transformation)** — Digital transformation and the Digital Dispatch System | التحول الرقمي ونظام الصادر الرقمي.
 
 ---
 
