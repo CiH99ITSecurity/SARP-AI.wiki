@@ -291,13 +291,11 @@ SARP AI Pro follows a continuous improvement approach focused on compatibility, 
 # 🏷️ Official Project Identity | الهوية الرسمية للمشروع
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/refs/heads/main/SARP_AI_ICON.png" alt="SARP AI Pro Icon" width="100">
+  <strong>SARP AI Pro</strong>
 </p>
 
-<h2 align="center">SARP AI Pro</h2>
-
 <p align="center">
-  <strong>Digital Intelligence System for Student Affairs & Registration</strong>
+  <strong>Digital Intelligence System for Student Affairs &amp; Registration</strong>
 </p>
 
 <p align="center">
@@ -315,11 +313,9 @@ SARP AI Pro follows a continuous improvement approach focused on compatibility, 
 ---
 
 <p align="center">
-  <strong>SARP AI Pro — Student Affairs & Registration</strong>
-</p>
-
-<p align="center">
-  Digital Transformation • Digital Intelligence • Artificial Intelligence
+  <strong>SARP AI — From Traditional Registration to Digital Intelligence.</strong>
+  <br>
+  <strong>سارب — من التسجيل التقليدي إلى الذكاء الرقمي.</strong>
 </p>
 
 <p align="center">
