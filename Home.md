@@ -1,22 +1,29 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/refs/heads/main/SARP_AI_ICON.png" alt="SARP AI Pro Official Icon" width="180">
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="أيقونة نظام سارب | SARP AI Icon" width="140">
+
+<h1>نظام سارب</h1>
+
+<h2>نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</h2>
+
+<h3>Digital Intelligence System for Student Affairs &amp; Registration</h3>
+
+<p><strong>SARP AI Pro</strong></p>
+
+<p>
+Digital Transformation • Digital Intelligence • Artificial Intelligence
+<br>
+التحول الرقمي • الذكاء الرقمي • الذكاء الاصطناعي
 </p>
 
-<h1 align="center">SARP AI Pro</h1>
-
-<h3 align="center">نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</h3>
-
-<p align="center">
-  <strong>Digital Intelligence System for Student Affairs & Registration</strong>
+<p>
+<a href="https://sarp.cih99.com">الموقع الرسمي | Official Website</a> •
+<a href="https://github.com/CiH99ITSecurity/SARP-AI/wiki">الويكي الرسمي | Official Wiki</a> •
+<a href="https://github.com/CiH99ITSecurity/SARP-AI/releases/tag/SARP_AI_Pro_v26_6_6_6">التحميل | Downloads</a> •
+<a href="https://github.com/CiH99ITSecurity/SARP-AI/discussions">مجتمع المستخدمين | Community</a>
 </p>
 
-<p align="center">
-  Digital Transformation • Digital Intelligence • Artificial Intelligence
-</p>
-
-<p align="center">
-  التحول الرقمي • الذكاء الرقمي • الذكاء الاصطناعي
-</p>
+</div>
 
 ---
 
