@@ -312,8 +312,6 @@ SARP AI Pro follows a continuous improvement approach focused on compatibility, 
 
 ---
 
----
-
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png"
