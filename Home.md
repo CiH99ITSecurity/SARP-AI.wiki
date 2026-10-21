@@ -227,27 +227,27 @@ Security and data protection capabilities depend on the protection mechanisms ac
 
 ## English
 
-SARP AI Pro uses a combination of programming technologies to support application development, automation, data processing, and intelligent digital solutions.
+SARP AI Pro combines multiple programming technologies to support application development, administrative automation, data processing, and digital intelligence.
 
 ### Programming Languages
 
-- **C#** — Application development and software integration.
-- **Python** — Intelligent processing, automation, and data analysis.
-- **Visual Basic** — Application logic, automation, and integration with supported Microsoft technologies.
+- **VBA (Visual Basic for Applications)** — Core system logic, Excel-based workflows, administrative automation, and data processing.
+- **C#** — Application development, software integration, and supporting digital tools.
+- **Python** — An evolving development component focused on intelligent processing, automation, and data analysis.
 
-The technologies used in each component depend on its implementation and integration requirements.
+Python development is ongoing as part of the continuous evolution of SARP AI Pro. The role and capabilities of each technology depend on the implemented components and their integration.
 
 ## العربية
 
-يعتمد SARP AI Pro على مجموعة من تقنيات البرمجة لتطوير التطبيقات، وأتمتة الإجراءات، ومعالجة البيانات، وبناء الحلول الرقمية الذكية.
+يجمع نظام SARP AI Pro بين عدة تقنيات برمجية لدعم تطوير التطبيقات، وأتمتة الإجراءات الإدارية، ومعالجة البيانات، وتطوير الحلول الرقمية الذكية.
 
 ### لغات البرمجة
 
-- **C# (سي شارب):** تطوير التطبيقات والتكامل البرمجي.
-- **Python (بايثون):** المعالجة الذكية وأتمتة المهام وتحليل البيانات.
-- **Visual Basic (فيجول بيسك):** تطوير منطق التطبيقات وأتمتة العمليات والتكامل مع تقنيات Microsoft المدعومة.
+- **VBA (Visual Basic for Applications):** منطق النظام الأساسي، وإجراءات العمل المعتمدة على Excel، والأتمتة الإدارية، ومعالجة البيانات.
+- **C# (سي شارب):** تطوير التطبيقات، والتكامل البرمجي، وبناء الأدوات الرقمية المساندة.
+- **Python (بايثون):** مكوّن برمجي قيد التطوير المستمر، يركز على المعالجة الذكية، وأتمتة المهام، وتحليل البيانات.
 
-تختلف استخدامات هذه التقنيات بحسب مكونات النظام وآلية تنفيذها ومتطلبات التكامل بينها.
+يتواصل تطوير مكوّنات Python ضمن مسيرة التطوير المستمر لنظام SARP AI Pro، وتختلف وظائف كل تقنية بحسب المكونات المنفذة وآليات التكامل بينها.
 
 ---
 
