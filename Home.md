@@ -272,7 +272,7 @@ This Wiki provides a central location for documenting SARP AI Pro, its capabilit
 
 تُعد هذه الموسوعة مرجعاً مركزياً لتوثيق نظام SARP AI Pro وإمكاناته وطريقة استخدامه وبنيته التقنية وسجل تطويره.
 
-## Planned Documentation Pages | صفحات التوثيق
+## Documentation Pages | صفحات التوثيق
 
 - **Features** — Detailed system capabilities.
 - **AI-Algorithms** — Implemented intelligent algorithms.
@@ -284,7 +284,6 @@ This Wiki provides a central location for documenting SARP AI Pro, its capabilit
 - **Version-History** — Release notes and changes.
 - **FAQ** — Frequently asked questions.
 - **Troubleshooting** — Technical issues and solutions.
-- **[Digital-Transformation](Digital-Transformation)** — Digital transformation and the Digital Dispatch System | التحول الرقمي ونظام الصادر الرقمي.
 
 ---
 
