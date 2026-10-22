@@ -275,7 +275,7 @@ This Wiki provides a central location for documenting SARP AI Pro, its capabilit
 ## Documentation Pages | صفحات التوثيق
 
 - [المميزات | Features](https://github.com/CiH99ITSecurity/SARP-AI/wiki/Features) — System capabilities | إمكانات النظام.
-- [الخوارزميات الذكية | AI Algorithms](https://github.com/CiH99ITSecurity/SARP-AI/wiki/AI-Algorithms) — Intelligent algorithms | الخوارزميات الذكية.
+* [[الخوارزميات الذكية | AI Algorithms](https://github.com/CiH99ITSecurity/SARP-AI/wiki/AI%E2%80%90Algorithms)](https://github.com/CiH99ITSecurity/SARP-AI/wiki/AI%E2%80%90Algorithms) — Intelligent algorithms | الخوارزميات الذكية.
 - [شؤون الطلبة والتسجيل | Student Affairs](https://github.com/CiH99ITSecurity/SARP-AI/wiki/Student-Affairs) — Student affairs and registration | شؤون الطلبة والتسجيل.
 - [التقارير والإحصائيات | Reports & Statistics](https://github.com/CiH99ITSecurity/SARP-AI/wiki/Reports-and-Statistics) — Reports and statistics | التقارير والإحصائيات.
 - [الوثائق والشهادات | Digital Documents](https://github.com/CiH99ITSecurity/SARP-AI/wiki/Digital-Documents) — Documents and certificates | الوثائق والشهادات.
