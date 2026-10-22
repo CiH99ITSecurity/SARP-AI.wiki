@@ -67,13 +67,31 @@ For details, see **Features**: https://github.com/CiH99ITSecurity/SARP-AI/wiki/F
 
 ---
 
-## 5. Does the system use machine learning or generative AI? | هل يستخدم النظام التعلم الآلي أو الذكاء الاصطناعي التوليدي؟
+## 5. Which Algorithms and AI Technologies Does SARP AI Pro Use? | ما الخوارزميات وتقنيات الذكاء الاصطناعي التي يستخدمها النظام؟
 
 ### English
-The available Wiki documentation describes intelligent algorithms and automated processing, but it does not by itself verify specific machine-learning models, neural networks, or generative-AI integrations. Such technologies should only be claimed after their implementation is confirmed.
+
+SARP AI Pro uses intelligent algorithms and AI technologies to support its student affairs, registration, data-processing, and administrative workflows. The documented algorithmic and AI areas include:
+
+1. **Search Algorithms** — for searching and retrieving relevant information.
+2. **Classification and Prediction Algorithms** — for organizing data into categories and supporting predictions.
+3. **Generative Artificial Intelligence (Generative AI)** — for generative AI capabilities, including the system's violation-search functionality.
+4. **Machine Learning** — for identifying patterns in data and supporting intelligent processing.
+5. **Deep Learning** — an advanced area of machine learning that uses multi-layer neural networks.
+
+For more information, see **AI Algorithms | الخوارزميات الذكية** in the official Wiki.
 
 ### العربية
-يصف توثيق Wiki المتاح الخوارزميات الذكية والمعالجة الآلية، لكنه لا يؤكد بمفرده استخدام نماذج تعلم آلي محددة أو شبكات عصبية أو تكاملات مع الذكاء الاصطناعي التوليدي. ولا ينبغي تأكيد استخدام هذه التقنيات إلا بعد التحقق من تطبيقها فعليًا.
+
+يستخدم نظام SARP AI Pro خوارزميات ذكية وتقنيات للذكاء الاصطناعي لدعم أعمال شؤون الطلبة والتسجيل ومعالجة البيانات والإجراءات الإدارية. وتشمل المحاور الموثقة للخوارزميات والذكاء الاصطناعي ما يأتي:
+
+1. **خوارزميات البحث:** للبحث عن المعلومات والسجلات المطلوبة واسترجاعها.
+2. **خوارزميات التصنيف والتنبؤ:** لتنظيم البيانات ضمن فئات ودعم التنبؤ بالنتائج.
+3. **الذكاء الاصطناعي التوليدي:** لدعم قدرات الذكاء الاصطناعي التوليدي، ومنها وظيفة البحث عن المخالفات في النظام.
+4. **التعلّم الآلي (Machine Learning):** للتعرّف على الأنماط في البيانات ودعم المعالجة الذكية.
+5. **التعلّم العميق (Deep Learning):** أحد مجالات التعلّم الآلي المتقدمة، ويستخدم الشبكات العصبية متعددة الطبقات.
+
+للمزيد من التفاصيل، راجع صفحة **AI Algorithms | الخوارزميات الذكية** في الويكي الرسمي.
 
 ---
 
