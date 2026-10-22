@@ -22,6 +22,7 @@ SARP AI Pro is intended to support student affairs and registration workflows in
 - Support for student registration procedures.
 - Processing and classification of student statuses.
 - Processing student transfer information between colleges.
+- Automating supported operations related to student grades and academic records.
 
 ### العربية
 يهدف نظام SARP AI Pro إلى دعم إجراءات شؤون الطلبة والتسجيل في مؤسسات التعليم العالي. وتشمل الإمكانات الموثقة:
@@ -30,6 +31,7 @@ SARP AI Pro is intended to support student affairs and registration workflows in
 - دعم إجراءات تسجيل الطلبة.
 - معالجة حالات الطلبة وتصنيفها.
 - معالجة معلومات انتقال الطلبة بين الكليات.
+- أتمتة العمليات المدعومة المتعلقة بدرجات الطلبة وسجلاتهم الدراسية.
 
 ---
 
@@ -40,7 +42,6 @@ The system documentation describes intelligent algorithms and automated processi
 
 - Processing student statistics and identifying selected student categories, including accepted students who have not completed registration.
 - Processing academic information for supported workflows.
-- Automating supported operations related to student grades and academic records.
 - Applying algorithms to correct and standardize compound names.
 - Supporting database organization and data-consistency processing through automated operations.
 - Searching violation records using the system's implemented search functions.
@@ -52,7 +53,6 @@ The system documentation describes intelligent algorithms and automated processi
 
 - معالجة إحصائيات الطلبة وتحديد فئات طلابية محددة، ومنها الطلبة المقبولون الذين لم يستكملوا إجراءات التسجيل.
 - معالجة المعلومات الأكاديمية ضمن الإجراءات التي يدعمها النظام.
-- أتمتة العمليات المدعومة المتعلقة بدرجات الطلبة وسجلاتهم الدراسية.
 - تطبيق خوارزميات لتصحيح الأسماء المركبة وتوحيد تنسيقها.
 - دعم تنظيم قواعد البيانات ومعالجة اتساق البيانات من خلال العمليات الآلية.
 - البحث عن سجلات المخالفات باستخدام وظائف البحث المطبقة في النظام.
