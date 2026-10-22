@@ -272,7 +272,6 @@ This Wiki provides a central location for documenting SARP AI Pro, its capabilit
 
 تُعد هذه الموسوعة مرجعاً مركزياً لتوثيق نظام SARP AI Pro وإمكاناته وطريقة استخدامه وبنيته التقنية وسجل تطويره.
 
-```markdown
 ## Documentation Pages | صفحات التوثيق
 
 - **[Features](Features)** — System capabilities | إمكانات النظام.
