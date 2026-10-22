@@ -274,17 +274,17 @@ This Wiki provides a central location for documenting SARP AI Pro, its capabilit
 
 ## Documentation Pages | صفحات التوثيق
 
-- **[Features](Features)** — System capabilities | إمكانات النظام.
-- **[AI-Algorithms](AI-Algorithms)** — Intelligent algorithms | الخوارزميات الذكية.
-- **[Student-Affairs](Student-Affairs)** — Student affairs and registration | شؤون الطلبة والتسجيل.
-- **[Reports-and-Statistics](Reports-and-Statistics)** — Reports and statistics | التقارير والإحصائيات.
-- **[Digital-Documents](Digital-Documents)** — Documents and certificates | الوثائق والشهادات.
-- **[Installation](Installation)** — Installation and setup | التثبيت والإعداد.
-- **[User-Guide](User-Guide)** — User instructions | دليل الاستخدام.
-- **[Version-History](Version-History)** — Releases and updates | الإصدارات والتحديثات.
-- **[FAQ](FAQ)** — Frequently asked questions | الأسئلة الشائعة.
-- **[Troubleshooting](Troubleshooting)** — Technical problems and solutions | المشكلات التقنية وحلولها.
-- **[Digital-Transformation](Digital-Transformation)** — Digital transformation and the Digital Dispatch System | التحول الرقمي ونظام الصادر الرقمي.
+- [المميزات | Features](https://github.com/CiH99ITSecurity/SARP-AI/wiki/Features) — System capabilities | إمكانات النظام.
+- [الخوارزميات الذكية | AI Algorithms](https://github.com/CiH99ITSecurity/SARP-AI/wiki/AI-Algorithms) — Intelligent algorithms | الخوارزميات الذكية.
+- [شؤون الطلبة والتسجيل | Student Affairs](https://github.com/CiH99ITSecurity/SARP-AI/wiki/Student-Affairs) — Student affairs and registration | شؤون الطلبة والتسجيل.
+- [التقارير والإحصائيات | Reports & Statistics](https://github.com/CiH99ITSecurity/SARP-AI/wiki/Reports-and-Statistics) — Reports and statistics | التقارير والإحصائيات.
+- [الوثائق والشهادات | Digital Documents](https://github.com/CiH99ITSecurity/SARP-AI/wiki/Digital-Documents) — Documents and certificates | الوثائق والشهادات.
+- [التثبيت والإعداد | Installation](https://github.com/CiH99ITSecurity/SARP-AI/wiki/Installation) — Installation and setup | التثبيت والإعداد.
+- [دليل الاستخدام | User Guide](https://github.com/CiH99ITSecurity/SARP-AI/wiki/User-Guide) — User instructions | دليل الاستخدام.
+- [سجل الإصدارات | Version History](https://github.com/CiH99ITSecurity/SARP-AI/wiki/Version-History) — Releases and updates | الإصدارات والتحديثات.
+- [الأسئلة الشائعة | FAQ](https://github.com/CiH99ITSecurity/SARP-AI/wiki/FAQ) — Frequently asked questions | الأسئلة الشائعة.
+- [المشكلات التقنية وحلولها | Troubleshooting](https://github.com/CiH99ITSecurity/SARP-AI/wiki/Troubleshooting) — Technical problems and solutions.
+- [التحول الرقمي | Digital Transformation](https://github.com/CiH99ITSecurity/SARP-AI/wiki/Digital-Transformation) — Digital transformation and the Digital Dispatch System | التحول الرقمي ونظام الصادر الرقمي.
 
 ---
 
