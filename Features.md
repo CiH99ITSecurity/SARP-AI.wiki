@@ -40,8 +40,10 @@ The system documentation describes intelligent algorithms and automated processi
 
 - Processing student statistics and identifying selected student categories, including accepted students who have not completed registration.
 - Processing academic information for supported workflows.
+- Automating supported operations related to student grades and academic records.
 - Applying algorithms to correct and standardize compound names.
 - Supporting database organization and data-consistency processing through automated operations.
+- Searching violation records using the system's implemented search functions.
 
 **Technical note:** These descriptions do not, by themselves, confirm the use of machine-learning models, neural networks, or generative-AI integrations. Such technologies should only be claimed when verified in the implementation.
 
@@ -50,8 +52,10 @@ The system documentation describes intelligent algorithms and automated processi
 
 - معالجة إحصائيات الطلبة وتحديد فئات طلابية محددة، ومنها الطلبة المقبولون الذين لم يستكملوا إجراءات التسجيل.
 - معالجة المعلومات الأكاديمية ضمن الإجراءات التي يدعمها النظام.
+- أتمتة العمليات المدعومة المتعلقة بدرجات الطلبة وسجلاتهم الدراسية.
 - تطبيق خوارزميات لتصحيح الأسماء المركبة وتوحيد تنسيقها.
 - دعم تنظيم قواعد البيانات ومعالجة اتساق البيانات من خلال العمليات الآلية.
+- البحث عن سجلات المخالفات باستخدام وظائف البحث المطبقة في النظام.
 
 **ملاحظة تقنية:** لا تؤكد هذه الأوصاف وحدها استخدام نماذج تعلم آلي أو شبكات عصبية أو تكاملات مع الذكاء الاصطناعي التوليدي. لا ينبغي ذكر هذه التقنيات إلا بعد التحقق من تطبيقها فعليًا.
 
