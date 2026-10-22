@@ -103,13 +103,23 @@ The available documentation does not specify every internal algorithm or databas
 
 ---
 
+## 7. Local Generative AI for Violation Search | الذكاء الاصطناعي التوليدي المحلي للبحث عن المخالفات
+
+### English
+SARP AI Pro operates locally on the user's computer after installation. Its generative-AI capability supports searching for violation records locally within the system, according to the implemented functionality.
+
+### العربية
+يعمل نظام SARP AI Pro محلياً على حاسوب المستخدم بعد التثبيت. وتدعم إمكانات الذكاء الاصطناعي التوليدي فيه البحث عن سجلات المخالفات محلياً داخل النظام، وفق الوظائف المطبقة.
+
+---
+
 ## ⚠️ Technical Accuracy | الدقة التقنية
 
 ### English
-The available documentation refers to intelligent algorithms and automated processing. It does **not**, by itself, verify the use of machine-learning models, neural networks, large language models, or generative-AI integrations. These technologies should only be listed if their implementation is confirmed in the relevant source code or technical documentation.
+SARP AI Pro is described as a locally installed system, and the violation-search capability is identified in this documentation as using generative AI locally. The available information does not, by itself, verify the use of specific machine-learning architectures, neural networks, or large language models. Those implementation details should only be listed when confirmed in the relevant source code or technical documentation.
 
 ### العربية
-يشير التوثيق المتاح إلى الخوارزميات الذكية والمعالجة الآلية، لكنه **لا يؤكد بمفرده** استخدام نماذج تعلم آلي أو شبكات عصبية أو نماذج لغوية كبيرة أو تكاملات مع الذكاء الاصطناعي التوليدي. ولا ينبغي إدراج هذه التقنيات إلا بعد التأكد من تطبيقها في الكود المصدري أو التوثيق التقني ذي الصلة.
+يوصف نظام SARP AI Pro بأنه نظام يُثبّت محلياً، وتُوثّق هنا إمكانية البحث عن المخالفات باستخدام الذكاء الاصطناعي التوليدي محلياً. ولا تؤكد المعلومات المتاحة بمفردها استخدام بنى محددة للتعلم الآلي أو شبكات عصبية أو نماذج لغوية كبيرة. ولا ينبغي إدراج هذه التفاصيل التنفيذية إلا بعد التحقق منها في الكود المصدري أو التوثيق التقني ذي الصلة.
 
 ---
 
