@@ -274,16 +274,17 @@ This Wiki provides a central location for documenting SARP AI Pro, its capabilit
 
 ## Documentation Pages | صفحات التوثيق
 
-- **Features** — Detailed system capabilities.
-- **AI-Algorithms** — Implemented intelligent algorithms.
-- **Student-Affairs** — Student affairs and registration.
-- **Reports-and-Statistics** — Reports and statistical processing.
-- **Digital-Documents** — Documents and certificates.
-- **Installation** — Installation and setup.
-- **User-Guide** — Operating procedures and instructions.
-- **Version-History** — Release notes and changes.
-- **FAQ** — Frequently asked questions.
-- **Troubleshooting** — Technical issues and solutions.
+- **[Features](Features)** — Detailed system capabilities.
+- **[AI-Algorithms](AI-Algorithms)** — Implemented intelligent algorithms.
+- **[Student-Affairs](Student-Affairs)** — Student affairs and registration.
+- **[Reports-and-Statistics](Reports-and-Statistics)** — Reports and statistical processing.
+- **[Digital-Documents](Digital-Documents)** — Documents and certificates.
+- **[Installation](Installation)** — Installation and setup.
+- **[User-Guide](User-Guide)** — Operating procedures and instructions.
+- **[Version-History](Version-History)** — Release notes and changes.
+- **[FAQ](FAQ)** — Frequently asked questions.
+- **[Troubleshooting](Troubleshooting)** — Technical issues and solutions.
+- **[Digital-Transformation](Digital-Transformation)** — Digital transformation and the Digital Dispatch System | التحول الرقمي ونظام الصادر الرقمي.
 
 ---
 
