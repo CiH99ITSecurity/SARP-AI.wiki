@@ -16,110 +16,136 @@
 ## 📌 Purpose | الهدف
 
 ### English
-This page documents the intelligent algorithms and automated data-processing capabilities described in the available SARP AI Pro Wiki documentation. It summarizes documented use cases without assuming implementation details that have not been verified.
+This page describes the algorithmic and intelligent data-processing capabilities used by SARP AI Pro. The topics below cover documented system workflows and the five main algorithmic and AI areas identified for the project.
 
 ### العربية
-توثّق هذه الصفحة الخوارزميات الذكية وإمكانات معالجة البيانات آليًا الواردة في توثيق SARP AI Pro المتاح. وتلخّص حالات الاستخدام الموثقة دون افتراض تفاصيل برمجية لم يتم التحقق منها.
+توضح هذه الصفحة إمكانات الخوارزميات ومعالجة البيانات الذكية المستخدمة في SARP AI Pro. وتشمل الموضوعات أدناه إجراءات العمل الموثقة في النظام والمحاور الخمسة الرئيسية للخوارزميات وتقنيات الذكاء الاصطناعي المعتمدة للمشروع.
 
 ---
 
 ## 1. Student Statistics Processing | معالجة إحصائيات الطلبة
 
 ### English
-The system documentation describes processing student statistics and identifying selected student categories, including accepted students who have not completed registration.
+The system processes student statistics and identifies selected student categories, including accepted students who have not completed registration.
 
-**Documented purpose:** Help organize statistical information and identify relevant student groups.
+**Purpose:** Help organize statistical information and identify relevant student groups.
 
 ### العربية
-يوضح توثيق النظام معالجة إحصائيات الطلبة وتحديد فئات طلابية محددة، ومنها الطلبة المقبولون الذين لم يستكملوا إجراءات التسجيل.
+يعالج النظام إحصائيات الطلبة ويحدد فئات طلابية معينة، ومنها الطلبة المقبولون الذين لم يستكملوا إجراءات التسجيل.
 
-**الغرض الموثق:** المساعدة في تنظيم المعلومات الإحصائية وتحديد الفئات الطلابية ذات الصلة.
+**الغرض:** المساعدة في تنظيم المعلومات الإحصائية وتحديد الفئات الطلابية ذات الصلة.
 
 ---
 
 ## 2. Student Transfer Information | معلومات انتقال الطلبة
 
 ### English
-The documented capability includes processing student-transfer information between colleges according to the procedures supported by the system.
-
-**Scope note:** This page does not specify transfer rules or decision logic that are not described in the available documentation.
+The system processes student-transfer information between colleges according to the procedures it supports.
 
 ### العربية
-تشمل الإمكانات الموثقة معالجة معلومات انتقال الطلبة بين الكليات وفق الإجراءات التي يدعمها النظام.
-
-**ملاحظة حول النطاق:** لا تحدد هذه الصفحة قواعد الانتقال أو منطق اتخاذ القرار غير الموضح في التوثيق المتاح.
+يعالج النظام معلومات انتقال الطلبة بين الكليات وفق الإجراءات التي يدعمها.
 
 ---
 
 ## 3. Student Status Processing | معالجة حالات الطلبة
 
 ### English
-The system is documented as processing and classifying student statuses to support academic and administrative work.
-
-**Documented purpose:** Organize status-related information for supported workflows.
+The system processes and classifies student statuses to support academic and administrative work.
 
 ### العربية
-يوثّق النظام معالجة حالات الطلبة وتصنيفها لدعم العمل الأكاديمي والإداري.
-
-**الغرض الموثق:** تنظيم المعلومات المرتبطة بحالات الطلبة ضمن الإجراءات التي يدعمها النظام.
+يعالج النظام حالات الطلبة ويصنفها لدعم العمل الأكاديمي والإداري.
 
 ---
 
 ## 4. Academic Data and University Statistics | البيانات الأكاديمية والإحصائيات الجامعية
 
 ### English
-The documentation describes processing academic data to prepare university statistical reports and summaries, along with supported operations involving grades and study information.
+The system processes academic data to prepare university statistical reports and summaries, including supported operations involving grades and study information.
 
 ### العربية
-يصف التوثيق معالجة البيانات الأكاديمية لإعداد التقارير والملخصات الإحصائية الجامعية، إلى جانب العمليات المدعومة المتعلقة بالدرجات والمعلومات الدراسية.
+يعالج النظام البيانات الأكاديمية لإعداد التقارير والملخصات الإحصائية الجامعية، بما في ذلك العمليات المدعومة المتعلقة بالدرجات والمعلومات الدراسية.
 
 ---
 
 ## 5. Compound Name Processing | معالجة الأسماء المركبة
 
 ### English
-The system documentation describes algorithms for correcting and standardizing compound names.
-
-**Documented purpose:** Improve consistency in the formatting and processing of names.
+The system uses name-processing capabilities to correct and standardize compound names and improve consistency in their formatting.
 
 ### العربية
-يصف توثيق النظام استخدام خوارزميات لمعالجة الأسماء المركبة وتصحيحها وتوحيد تنسيقها.
-
-**الغرض الموثق:** تحسين اتساق كتابة الأسماء ومعالجتها.
+يستخدم النظام إمكانات لمعالجة الأسماء المركبة وتصحيحها وتوحيد تنسيقها، بما يسهم في تحسين اتساق كتابتها ومعالجتها.
 
 ---
 
 ## 6. Database Organization and Consistency | تنظيم قواعد البيانات واتساقها
 
 ### English
-Documented automated operations support database creation, correction, organization, and data-consistency processing.
-
-The available documentation does not specify every internal algorithm or database-validation rule.
+Automated operations support database creation, correction, organization, and data-consistency processing.
 
 ### العربية
-تدعم العمليات الآلية الموثقة إنشاء قواعد البيانات وتصحيحها وتنظيمها ومعالجة اتساق البيانات.
-
-ولا يحدد التوثيق المتاح جميع الخوارزميات الداخلية أو قواعد التحقق من قواعد البيانات.
+تدعم العمليات الآلية إنشاء قواعد البيانات وتصحيحها وتنظيمها ومعالجة اتساق البيانات.
 
 ---
 
-## 7. Local Generative AI for Violation Search | الذكاء الاصطناعي التوليدي المحلي للبحث عن المخالفات
+# Five Main Algorithmic and AI Areas | المحاور الخمسة الرئيسية للخوارزميات والذكاء الاصطناعي
+
+## 7. Search Algorithms | خوارزميات البحث
 
 ### English
-SARP AI Pro operates locally on the user's computer after installation. Its generative-AI capability supports searching for violation records locally within the system, according to the implemented functionality.
+Search algorithms help locate and retrieve relevant records and information from the system's data. One example is searching for student information or violation records using the available search functions.
 
 ### العربية
-يعمل نظام SARP AI Pro محلياً على حاسوب المستخدم بعد التثبيت. وتدعم إمكانات الذكاء الاصطناعي التوليدي فيه البحث عن سجلات المخالفات محلياً داخل النظام، وفق الوظائف المطبقة.
+تساعد خوارزميات البحث على الوصول إلى السجلات والمعلومات المطلوبة واسترجاعها من بيانات النظام. ومن أمثلتها البحث عن معلومات الطلبة أو سجلات المخالفات باستخدام وظائف البحث المتاحة.
 
 ---
 
-## ⚠️ Technical Accuracy | الدقة التقنية
+## 8. Classification and Prediction Algorithms | خوارزميات التصنيف والتنبؤ
 
 ### English
-SARP AI Pro is described as a locally installed system, and the violation-search capability is identified in this documentation as using generative AI locally. The available information does not, by itself, verify the use of specific machine-learning architectures, neural networks, or large language models. Those implementation details should only be listed when confirmed in the relevant source code or technical documentation.
+Classification algorithms organize records into categories based on relevant data characteristics. Prediction algorithms use available data to estimate or predict outcomes where the system's implemented functions support that operation.
 
 ### العربية
-يوصف نظام SARP AI Pro بأنه نظام يُثبّت محلياً، وتُوثّق هنا إمكانية البحث عن المخالفات باستخدام الذكاء الاصطناعي التوليدي محلياً. ولا تؤكد المعلومات المتاحة بمفردها استخدام بنى محددة للتعلم الآلي أو شبكات عصبية أو نماذج لغوية كبيرة. ولا ينبغي إدراج هذه التفاصيل التنفيذية إلا بعد التحقق منها في الكود المصدري أو التوثيق التقني ذي الصلة.
+تنظم خوارزميات التصنيف السجلات ضمن فئات استنادًا إلى خصائص البيانات ذات الصلة. أما خوارزميات التنبؤ فتستخدم البيانات المتاحة لتقدير النتائج أو التنبؤ بها ضمن الوظائف التي يطبقها النظام.
+
+---
+
+## 9. Generative Artificial Intelligence | الذكاء الاصطناعي التوليدي
+
+### English
+Generative AI is one of the AI areas identified for SARP AI Pro. The system includes a violation-search capability described as using generative AI. Its role and outputs should be understood in the context of the functionality implemented in the application.
+
+### العربية
+يمثل الذكاء الاصطناعي التوليدي أحد محاور الذكاء الاصطناعي في SARP AI Pro. ويتضمن النظام وظيفة للبحث عن المخالفات موصوفة بأنها تستخدم الذكاء الاصطناعي التوليدي. ويُفهم دور هذه التقنية ومخرجاتها ضمن الوظائف المطبقة في البرنامج.
+
+---
+
+## 10. Machine Learning | التعلّم الآلي
+
+### English
+Machine learning involves methods that identify patterns in data and use those patterns to support tasks such as analysis, classification, or prediction. In the SARP AI Pro project, machine learning is identified as one of the techniques used in the system's data-processing workflow.
+
+### العربية
+يشمل التعلّم الآلي أساليب تتعرف على الأنماط الموجودة في البيانات وتستفيد منها لدعم مهام مثل التحليل والتصنيف والتنبؤ. ويُعد التعلّم الآلي أحد التقنيات المستخدمة في مسار معالجة البيانات ضمن مشروع SARP AI Pro.
+
+---
+
+## 11. Deep Learning | التعلّم العميق
+
+### English
+Deep learning is an area of machine learning that uses multi-layer neural networks to learn complex patterns from data. It is identified as part of the SARP AI Pro project's AI-processing workflow, as represented in the project's explanatory diagram.
+
+### العربية
+التعلّم العميق هو أحد مجالات التعلّم الآلي، ويستخدم شبكات عصبية متعددة الطبقات لتعلّم الأنماط المعقدة من البيانات. وقد أُدرج ضمن مسار معالجة الذكاء الاصطناعي في مشروع SARP AI Pro كما يوضحه المخطط التفسيري للمشروع.
+
+---
+
+## 🔎 How the Processing Workflow Fits Together | ترابط مراحل المعالجة
+
+### English
+At a high level, the workflow can include input data, preparation and analysis, classification or prediction where applicable, and the production of outputs such as reports or documents. The specific sequence depends on the feature being used.
+
+### العربية
+بصورة عامة، يمكن أن يشمل مسار العمل إدخال البيانات وتجهيزها وتحليلها، ثم تصنيفها أو التنبؤ بنتائجها عند انطباق ذلك، وصولًا إلى إنتاج مخرجات مثل التقارير أو الوثائق. ويعتمد التسلسل المحدد على الوظيفة المستخدمة داخل النظام.
 
 ---
 
