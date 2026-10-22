@@ -272,18 +272,19 @@ This Wiki provides a central location for documenting SARP AI Pro, its capabilit
 
 تُعد هذه الموسوعة مرجعاً مركزياً لتوثيق نظام SARP AI Pro وإمكاناته وطريقة استخدامه وبنيته التقنية وسجل تطويره.
 
+```markdown
 ## Documentation Pages | صفحات التوثيق
 
-- **[Features](Features)** — Detailed system capabilities.
-- **[AI-Algorithms](AI-Algorithms)** — Implemented intelligent algorithms.
-- **[Student-Affairs](Student-Affairs)** — Student affairs and registration.
-- **[Reports-and-Statistics](Reports-and-Statistics)** — Reports and statistical processing.
-- **[Digital-Documents](Digital-Documents)** — Documents and certificates.
-- **[Installation](Installation)** — Installation and setup.
-- **[User-Guide](User-Guide)** — Operating procedures and instructions.
-- **[Version-History](Version-History)** — Release notes and changes.
-- **[FAQ](FAQ)** — Frequently asked questions.
-- **[Troubleshooting](Troubleshooting)** — Technical issues and solutions.
+- **[Features](Features)** — System capabilities | إمكانات النظام.
+- **[AI-Algorithms](AI-Algorithms)** — Intelligent algorithms | الخوارزميات الذكية.
+- **[Student-Affairs](Student-Affairs)** — Student affairs and registration | شؤون الطلبة والتسجيل.
+- **[Reports-and-Statistics](Reports-and-Statistics)** — Reports and statistics | التقارير والإحصائيات.
+- **[Digital-Documents](Digital-Documents)** — Documents and certificates | الوثائق والشهادات.
+- **[Installation](Installation)** — Installation and setup | التثبيت والإعداد.
+- **[User-Guide](User-Guide)** — User instructions | دليل الاستخدام.
+- **[Version-History](Version-History)** — Releases and updates | الإصدارات والتحديثات.
+- **[FAQ](FAQ)** — Frequently asked questions | الأسئلة الشائعة.
+- **[Troubleshooting](Troubleshooting)** — Technical problems and solutions | المشكلات التقنية وحلولها.
 - **[Digital-Transformation](Digital-Transformation)** — Digital transformation and the Digital Dispatch System | التحول الرقمي ونظام الصادر الرقمي.
 
 ---
