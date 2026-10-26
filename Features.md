@@ -4,9 +4,10 @@
   <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="SARP AI Pro Official Icon | الأيقونة الرسمية" width="120">
 </p>
 
-<h1 align="center">SARP AI Pro</h1>
+<h1 align="center">سارب للذكاء الرقمي</h1>
 <h2 align="center">Features | المميزات والإمكانات</h2>
 <p align="center">
+  <strong>SARP AI Pro</strong><br>
   <strong>Digital Intelligence System for Student Affairs &amp; Registration</strong><br>
   <strong>نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</strong>
 </p>
@@ -16,7 +17,7 @@
 ## 🎓 Student Affairs & Registration | شؤون الطلبة والتسجيل
 
 ### English
-SARP AI Pro is intended to support student affairs and registration workflows in higher education institutions. Documented capabilities include:
+SARP AI Pro is intended to support student affairs and registration workflows in higher education institutions. The project defines itself as the first digital intelligence system for managing student affairs and registration in higher education. Documented capabilities include:
 
 - Student information management.
 - Support for student registration procedures.
@@ -25,7 +26,7 @@ SARP AI Pro is intended to support student affairs and registration workflows in
 - Automating supported operations related to student grades and academic records.
 
 ### العربية
-يهدف نظام SARP AI Pro إلى دعم إجراءات شؤون الطلبة والتسجيل في مؤسسات التعليم العالي. وتشمل الإمكانات الموثقة:
+يهدف **سارب للذكاء الرقمي** إلى دعم إجراءات شؤون الطلبة والتسجيل في مؤسسات التعليم العالي. ويعرّف المشروع نفسه بأنه أول نظام ذكاء رقمي لإدارة شؤون الطلبة والتسجيل في التعليم العالي. وتشمل الإمكانات الموثقة:
 
 - إدارة معلومات الطلبة.
 - دعم إجراءات تسجيل الطلبة.
@@ -49,7 +50,7 @@ The system documentation describes intelligent algorithms and automated processi
 **Technical note:** These descriptions do not, by themselves, confirm the use of machine-learning models, neural networks, or generative-AI integrations. Such technologies should only be claimed when verified in the implementation.
 
 ### العربية
-يوضح توثيق النظام استخدام خوارزميات ذكية وتقنيات معالجة آلية لدعم عمليات أكاديمية وإدارية محددة.
+يوضح توثيق **سارب للذكاء الرقمي** استخدام خوارزميات ذكية وتقنيات معالجة آلية لدعم عمليات أكاديمية وإدارية محددة.
 
 - معالجة إحصائيات الطلبة وتحديد فئات طلابية محددة، ومنها الطلبة المقبولون الذين لم يستكملوا إجراءات التسجيل.
 - معالجة المعلومات الأكاديمية ضمن الإجراءات التي يدعمها النظام.
@@ -92,7 +93,7 @@ The system supports academic and graduation-document workflows according to the 
 - Organizing digital records.
 
 ### العربية
-يدعم النظام إجراءات الوثائق الأكاديمية ووثائق التخرج وفق الوظائف المطبقة في البرنامج، ومنها:
+يدعم **سارب للذكاء الرقمي** إجراءات الوثائق الأكاديمية ووثائق التخرج وفق الوظائف المطبقة في البرنامج، ومنها:
 
 - إعداد الوثائق الأكاديمية.
 - دعم وثائق التخرج والشهادات الأكاديمية.
@@ -113,7 +114,7 @@ SARP AI Pro aims to reduce reliance on traditional paper-based procedures by sup
 - Supporting the organization of outgoing correspondence records through electronic registration, sequential numbering, searching, tracking, and retrieval where supported.
 
 ### العربية
-يهدف نظام SARP AI Pro إلى تقليل الاعتماد على الإجراءات الورقية التقليدية من خلال دعم سير العمل الرقمي المنظم وإدارة المعلومات، ويشمل ذلك:
+يهدف **سارب للذكاء الرقمي** إلى تقليل الاعتماد على الإجراءات الورقية التقليدية من خلال دعم سير العمل الرقمي المنظم وإدارة المعلومات، ويشمل ذلك:
 
 - تنظيم سجلات الطلبة.
 - تسهيل الوصول إلى المعلومات.
@@ -136,7 +137,7 @@ Documented data-management capabilities include:
 Security and data-protection capabilities depend on the mechanisms actually implemented in the application and its operating environment.
 
 ### العربية
-تشمل إمكانات إدارة البيانات الموثقة:
+تشمل إمكانات إدارة البيانات الموثقة في **سارب للذكاء الرقمي**:
 
 - دعم إنشاء قواعد البيانات وتصحيحها وتنظيمها.
 - معالجة اتساق البيانات.
@@ -161,8 +162,8 @@ Security and data-protection capabilities depend on the mechanisms actually impl
 </p>
 
 <p align="center">
-  <strong>سارب — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
-  <strong>SARP AI — From Traditional Registration to Digital Intelligence.</strong>
+  <strong>سارب للذكاء الرقمي — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
+  <strong>SARP AI Pro — From Traditional Registration to Digital Intelligence.</strong>
 </p>
 
 <p align="center">© SARP AI Pro — All Rights Reserved | جميع الحقوق محفوظة</p>
