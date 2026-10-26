@@ -1,14 +1,20 @@
 # 🛠️ Troubleshooting | المشكلات التقنية وحلولها
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="SARP AI Pro Official Icon | الأيقونة الرسمية" width="120">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="الأيقونة الرسمية لسارب للذكاء الرقمي | SARP AI Pro Official Icon" width="120">
 </p>
 
-<h1 align="center">SARP AI Pro</h1>
-<h2 align="center">Troubleshooting | المشكلات التقنية وحلولها</h2>
+<h1 align="center">سارب للذكاء الرقمي</h1>
+<h2 align="center">SARP AI Pro</h2>
+<h3 align="center">Troubleshooting | المشكلات التقنية وحلولها</h3>
 <p align="center">
   <strong>Digital Intelligence System for Student Affairs &amp; Registration</strong><br>
   <strong>نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</strong>
+</p>
+
+<p align="center">
+  <strong>هو أول نظام ذكاء رقمي لإدارة شؤون الطلبة والتسجيل في التعليم العالي.</strong><br>
+  <strong>The first digital intelligence system for student affairs and registration in higher education.</strong>
 </p>
 
 ---
@@ -19,7 +25,7 @@
 This page provides general, low-risk guidance for reporting and investigating problems related to obtaining, installing, or using SARP AI Pro. It does not replace the official installation instructions or technical support.
 
 ### العربية
-تقدم هذه الصفحة إرشادات عامة وآمنة للإبلاغ عن المشكلات المتعلقة بالحصول على SARP AI Pro أو تثبيته أو استخدامه. ولا تحل محل تعليمات التثبيت الرسمية أو الدعم الفني.
+تقدم هذه الصفحة إرشادات عامة وآمنة للإبلاغ عن المشكلات المتعلقة بالحصول على **سارب للذكاء الرقمي** أو تثبيته أو استخدامه. ولا تحل محل تعليمات التثبيت الرسمية أو الدعم الفني.
 
 ---
 
@@ -167,7 +173,7 @@ The project documentation lists the following contact channels for activation or
 The troubleshooting steps on this page are general guidance. They do not imply that every listed issue is a known defect in SARP AI Pro. Follow official instructions and avoid actions that could delete data or change system files without guidance.
 
 ### العربية
-خطوات معالجة المشكلات في هذه الصفحة إرشادات عامة، ولا تعني أن جميع المشكلات المذكورة عيوب معروفة في SARP AI Pro. اتبع التعليمات الرسمية وتجنب الإجراءات التي قد تحذف البيانات أو تغيّر ملفات النظام دون توجيه.
+خطوات معالجة المشكلات في هذه الصفحة إرشادات عامة، ولا تعني أن جميع المشكلات المذكورة عيوب معروفة في سارب للذكاء الرقمي (SARP AI Pro). اتبع التعليمات الرسمية وتجنب الإجراءات التي قد تحذف البيانات أو تغيّر ملفات النظام دون توجيه.
 
 ---
 
@@ -182,12 +188,12 @@ The troubleshooting steps on this page are general guidance. They do not imply t
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="SARP AI Pro Official Logo | الشعار الرسمي" width="280">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="الشعار الرسمي لسارب للذكاء الرقمي | SARP AI Pro Official Logo" width="280">
 </p>
 
 <p align="center">
-  <strong>سارب — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
-  <strong>SARP AI — From Traditional Registration to Digital Intelligence.</strong>
+  <strong>سارب للذكاء الرقمي — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
+  <strong>SARP AI Pro — From Traditional Registration to Digital Intelligence.</strong>
 </p>
 
 <p align="center">© SARP AI Pro — All Rights Reserved | جميع الحقوق محفوظة</p>
