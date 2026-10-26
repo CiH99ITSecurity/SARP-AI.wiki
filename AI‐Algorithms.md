@@ -160,7 +160,7 @@ Student and academic records should be handled according to the institution's ap
 ## 📚 Related Documentation | التوثيق المرتبط
 
 - **Features | المميزات:** https://github.com/CiH99ITSecurity/SARP-AI/wiki/Features
-- **Student Affairs | شؤون الطلبة:** https://github.com/CiH99ITSecurity/SARP-AI/wiki/Student-Affairs
+- **Student Affairs | شؤون الطلبة:** https://github.com/CiH99ITSecurity/SARP-AI/wiki/Student%20Affairs
 - **Reports and Statistics | التقارير والإحصائيات:** https://github.com/CiH99ITSecurity/SARP-AI/wiki/Reports-and-Statistics
 - **Digital Documents | الوثائق الرقمية:** https://github.com/CiH99ITSecurity/SARP-AI/wiki/Digital-Documents
 - **Official Wiki | الويكي الرسمي:** https://github.com/CiH99ITSecurity/SARP-AI/wiki
