@@ -1,14 +1,20 @@
 # 🚀 Version History | سجل الإصدارات
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="SARP AI Pro Official Icon | الأيقونة الرسمية" width="120">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="الأيقونة الرسمية لسارب للذكاء الرقمي | SARP AI Pro Official Icon" width="120">
 </p>
 
-<h1 align="center">SARP AI Pro</h1>
-<h2 align="center">Version History | سجل الإصدارات والتحديثات</h2>
+<h1 align="center">سارب للذكاء الرقمي</h1>
+<h2 align="center">SARP AI Pro</h2>
+<h3 align="center">Version History | سجل الإصدارات والتحديثات</h3>
 <p align="center">
   <strong>Digital Intelligence System for Student Affairs &amp; Registration</strong><br>
   <strong>نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</strong>
+</p>
+
+<p align="center">
+  <strong>هو أول نظام ذكاء رقمي لإدارة شؤون الطلبة والتسجيل في التعليم العالي.</strong><br>
+  <strong>The first digital intelligence system for student affairs and registration in higher education.</strong>
 </p>
 
 ---
@@ -19,7 +25,7 @@
 This page provides links to the official SARP AI Pro releases and records version information that has been documented in the project. For complete release-specific details, consult each release page and its notes.
 
 ### العربية
-توفر هذه الصفحة روابط إصدارات SARP AI Pro الرسمية وتسجل معلومات الإصدارات الواردة في توثيق المشروع. وللاطلاع على التفاصيل الكاملة لكل إصدار، يُرجى مراجعة صفحة الإصدار وملاحظاته.
+توفر هذه الصفحة روابط إصدارات **سارب للذكاء الرقمي (SARP AI Pro)** الرسمية وتسجل معلومات الإصدارات الواردة في توثيق المشروع. وللاطلاع على التفاصيل الكاملة لكل إصدار، يُرجى مراجعة صفحة الإصدار وملاحظاته.
 
 ---
 
@@ -33,7 +39,7 @@ This page provides links to the official SARP AI Pro releases and records versio
 - Release page: https://github.com/CiH99ITSecurity/SARP-AI/releases/tag/SARP_AI_Pro_v26_6_6_6
 
 **العربية**
-- اسم المنتج: SARP AI Pro
+- اسم المنتج: سارب للذكاء الرقمي (SARP AI Pro)
 - الإصدار: v26.6.6.6
 - صفحة الإصدار: https://github.com/CiH99ITSecurity/SARP-AI/releases/tag/SARP_AI_Pro_v26_6_6_6
 
@@ -87,12 +93,12 @@ Version labels and release names should be copied from the official release page
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="SARP AI Pro Official Logo | الشعار الرسمي" width="280">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="الشعار الرسمي لسارب للذكاء الرقمي | SARP AI Pro Official Logo" width="280">
 </p>
 
 <p align="center">
-  <strong>سارب — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
-  <strong>SARP AI — From Traditional Registration to Digital Intelligence.</strong>
+  <strong>سارب للذكاء الرقمي — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
+  <strong>SARP AI Pro — From Traditional Registration to Digital Intelligence.</strong>
 </p>
 
 <p align="center">© SARP AI Pro — All Rights Reserved | جميع الحقوق محفوظة</p>
