@@ -4,9 +4,10 @@
   <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="SARP AI Pro official application icon | الأيقونة الرسمية لتطبيق سارب للذكاء الرقمي" width="120">
 </p>
 
-<h1 align="center">SARP AI Pro</h1>
+<h1 align="center">سارب للذكاء الرقمي</h1>
 <h2 align="center">AI Algorithms | الخوارزميات الذكية</h2>
 <p align="center">
+  <strong>SARP AI Pro</strong><br>
   <strong>Digital Intelligence System for Student Affairs &amp; Registration</strong><br>
   <strong>نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</strong>
 </p>
@@ -19,7 +20,7 @@
 This page describes the documented data-processing workflows and algorithmic capabilities associated with SARP AI Pro. It explains how the system supports student statistics, transfer information, student-status processing, academic reporting, name processing, database organization, and search. Specific AI techniques are described only to the extent that their implementation can be verified.
 
 ### العربية
-توضح هذه الصفحة إجراءات معالجة البيانات والإمكانات الخوارزمية المرتبطة بنظام **SARP AI Pro — سارب للذكاء الرقمي**. وتتناول دعم إحصائيات الطلبة، ومعلومات انتقالهم، ومعالجة حالاتهم، وإعداد التقارير الأكاديمية، ومعالجة الأسماء، وتنظيم قواعد البيانات، والبحث. أما التقنيات المحددة للذكاء الاصطناعي، فينبغي وصفها بقدر ما يمكن التحقق من تطبيقها فعليًا في النظام.
+توضح هذه الصفحة إجراءات معالجة البيانات والإمكانات الخوارزمية المرتبطة بنظام **سارب للذكاء الرقمي**. وتتناول دعم إحصائيات الطلبة، ومعلومات انتقالهم، ومعالجة حالاتهم، وإعداد التقارير الأكاديمية، ومعالجة الأسماء، وتنظيم قواعد البيانات، والبحث. أما التقنيات المحددة للذكاء الاصطناعي، فينبغي وصفها بقدر ما يمكن التحقق من تطبيقها فعليًا في النظام.
 
 ---
 
@@ -31,7 +32,7 @@ SARP AI Pro processes student statistics and can identify selected student categ
 **Purpose:** Help organize statistical information and identify relevant student groups.
 
 ### العربية
-يعالج نظام سارب للذكاء الرقمي إحصائيات الطلبة، ويمكنه تحديد فئات طلابية معينة، ومنها الطلبة المقبولون الذين لم يستكملوا إجراءات التسجيل، وفق البيانات وإجراءات العمل المتاحة.
+يعالج سارب للذكاء الرقمي إحصائيات الطلبة، ويمكنه تحديد فئات طلابية معينة، ومنها الطلبة المقبولون الذين لم يستكملوا إجراءات التسجيل، وفق البيانات وإجراءات العمل المتاحة.
 
 **الغرض:** تنظيم المعلومات الإحصائية وتحديد الفئات الطلابية ذات الصلة.
 
@@ -43,7 +44,7 @@ SARP AI Pro processes student statistics and can identify selected student categ
 The system processes student-transfer information between colleges according to the transfer procedures and data supported by the application.
 
 ### العربية
-يعالج النظام معلومات انتقال الطلبة بين الكليات وفق إجراءات الانتقال والبيانات التي يدعمها التطبيق.
+يعالج سارب للذكاء الرقمي معلومات انتقال الطلبة بين الكليات وفق إجراءات الانتقال والبيانات التي يدعمها التطبيق.
 
 ---
 
@@ -53,7 +54,7 @@ The system processes student-transfer information between colleges according to 
 The system processes and organizes student-status information to support academic and administrative work, based on the available records and implemented functions.
 
 ### العربية
-يعالج النظام معلومات حالات الطلبة وينظمها لدعم العمل الأكاديمي والإداري، استنادًا إلى السجلات المتاحة والوظائف المطبقة.
+يعالج سارب للذكاء الرقمي معلومات حالات الطلبة وينظمها لدعم العمل الأكاديمي والإداري، استنادًا إلى السجلات المتاحة والوظائف المطبقة.
 
 ---
 
@@ -63,7 +64,7 @@ The system processes and organizes student-status information to support academi
 SARP AI Pro processes supported academic data to prepare university statistics, reports, and summaries, including operations involving grades and study information.
 
 ### العربية
-يعالج نظام سارب للذكاء الرقمي البيانات الأكاديمية التي يدعمها لإعداد الإحصائيات والتقارير والملخصات الجامعية، بما في ذلك العمليات المتعلقة بالدرجات والمعلومات الدراسية.
+يعالج سارب للذكاء الرقمي البيانات الأكاديمية التي يدعمها لإعداد الإحصائيات والتقارير والملخصات الجامعية، بما في ذلك العمليات المتعلقة بالدرجات والمعلومات الدراسية.
 
 ---
 
@@ -73,7 +74,7 @@ SARP AI Pro processes supported academic data to prepare university statistics, 
 The system includes name-processing functions intended to help correct or standardize compound names and improve consistency in how names are written and handled.
 
 ### العربية
-يتضمن النظام وظائف لمعالجة الأسماء، تهدف إلى المساعدة في تصحيح الأسماء المركبة أو توحيد تنسيقها وتحسين اتساق كتابتها ومعالجتها.
+يتضمن سارب للذكاء الرقمي وظائف لمعالجة الأسماء، تهدف إلى المساعدة في تصحيح الأسماء المركبة أو توحيد تنسيقها وتحسين اتساق كتابتها ومعالجتها.
 
 ---
 
@@ -83,7 +84,7 @@ The system includes name-processing functions intended to help correct or standa
 Automated operations support database creation, correction, organization, and data-consistency tasks within the workflows implemented by the application.
 
 ### العربية
-تدعم العمليات الآلية مهام إنشاء قواعد البيانات وتصحيحها وتنظيمها ومعالجة اتساق البيانات ضمن إجراءات العمل المطبقة في البرنامج.
+تدعم العمليات الآلية في سارب للذكاء الرقمي مهام إنشاء قواعد البيانات وتصحيحها وتنظيمها ومعالجة اتساق البيانات ضمن إجراءات العمل المطبقة في البرنامج.
 
 ---
 
@@ -93,7 +94,7 @@ Automated operations support database creation, correction, organization, and da
 Search functions help users locate and retrieve relevant records from the system's data. Examples include searching for student information or violation records through the available application functions.
 
 ### العربية
-تساعد وظائف البحث المستخدمين على الوصول إلى السجلات المطلوبة واسترجاعها من بيانات النظام. ومن أمثلتها البحث عن معلومات الطلبة أو سجلات المخالفات باستخدام وظائف البحث المتاحة في التطبيق.
+تساعد وظائف البحث في سارب للذكاء الرقمي المستخدمين على الوصول إلى السجلات المطلوبة واسترجاعها من بيانات النظام. ومن أمثلتها البحث عن معلومات الطلبة أو سجلات المخالفات باستخدام وظائف البحث المتاحة في التطبيق.
 
 ---
 
@@ -113,7 +114,7 @@ Classification groups records according to relevant characteristics, while predi
 Generative AI refers to techniques that produce new content or responses. Any statement that SARP AI Pro uses generative AI for a specific task, such as searching violation records, should be supported by a verified implementation and a clear description of how the feature works.
 
 ### العربية
-يشير الذكاء الاصطناعي التوليدي إلى تقنيات تُنتج محتوى أو استجابات جديدة. وأي تصريح بأن نظام سارب للذكاء الرقمي يستخدم هذه التقنية في مهمة محددة، مثل البحث عن سجلات المخالفات، ينبغي أن يستند إلى تطبيق فعلي يمكن التحقق منه وإلى وصف واضح لآلية عمل الوظيفة.
+يشير الذكاء الاصطناعي التوليدي إلى تقنيات تُنتج محتوى أو استجابات جديدة. وأي تصريح بأن سارب للذكاء الرقمي يستخدم هذه التقنية في مهمة محددة، مثل البحث عن سجلات المخالفات، ينبغي أن يستند إلى تطبيق فعلي يمكن التحقق منه وإلى وصف واضح لآلية عمل الوظيفة.
 
 ---
 
@@ -123,7 +124,7 @@ Generative AI refers to techniques that produce new content or responses. Any st
 Machine learning is a field of computing in which models learn patterns from data. This page does not assume that a machine-learning model is deployed in SARP AI Pro; such a claim should be added only after the relevant code, model, or implemented workflow has been verified.
 
 ### العربية
-التعلّم الآلي مجال حاسوبي تتعلم فيه النماذج الأنماط من البيانات. ولا تفترض هذه الصفحة أن نظام سارب للذكاء الرقمي يتضمن نموذج تعلّم آلي مطبقًا؛ إذ ينبغي إضافة هذا الوصف بعد التحقق من الشيفرة البرمجية أو النموذج أو مسار العمل المنفذ ذي الصلة.
+التعلّم الآلي مجال حاسوبي تتعلم فيه النماذج الأنماط من البيانات. ولا تفترض هذه الصفحة أن سارب للذكاء الرقمي يتضمن نموذج تعلّم آلي مطبقًا؛ إذ ينبغي إضافة هذا الوصف بعد التحقق من الشيفرة البرمجية أو النموذج أو مسار العمل المنفذ ذي الصلة.
 
 ---
 
@@ -174,7 +175,7 @@ Student and academic records should be handled according to the institution's ap
 
 <p align="center">
   <strong>سارب للذكاء الرقمي — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
-  <strong>SARP AI — From Traditional Registration to Digital Intelligence.</strong>
+  <strong>SARP AI Pro — From Traditional Registration to Digital Intelligence.</strong>
 </p>
 
 <p align="center">© SARP AI Pro — All Rights Reserved | جميع الحقوق محفوظة</p>
