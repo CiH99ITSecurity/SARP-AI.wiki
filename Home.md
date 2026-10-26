@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="أيقونة نظام سارب | SARP AI Icon" width="140">
 
-<h1>نظام سارب</h1>
+<h1>سارب للذكاء الرقمي</h1>
 
 <h2>نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</h2>
 
@@ -39,7 +39,7 @@ SARP AI Pro aims to transform traditional paper-based procedures into organized 
 
 ## العربية
 
-سارب SARP AI Pro هو نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل في مؤسسات التعليم العالي.
+سارب للذكاء الرقمي هو نظام متخصص لإدارة شؤون الطلبة والتسجيل في مؤسسات التعليم العالي.
 
 يجمع النظام بين الأتمتة الإدارية والخوارزميات الذكية ومعالجة البيانات والتحليل الإحصائي والإدارة الرقمية للوثائق، بهدف تطوير كفاءة العمل الأكاديمي والإداري وتحسين تنظيم المعلومات.
 
@@ -68,7 +68,7 @@ To provide an integrated digital environment that supports student affairs and r
 
 SARP AI Pro incorporates intelligent algorithms and automated processing techniques to support specific academic and administrative operations.
 
-يتضمن نظام SARP AI Pro خوارزميات ذكية وتقنيات معالجة آلية لدعم مجموعة من العمليات الأكاديمية والإدارية.
+يتضمن نظام سارب للذكاء الرقمي خوارزميات ذكية وتقنيات معالجة آلية لدعم مجموعة من العمليات الأكاديمية والإدارية.
 
 ## Intelligent Capabilities | الإمكانات الذكية
 
@@ -239,7 +239,7 @@ Python development is ongoing as part of the continuous evolution of SARP AI Pro
 
 ## العربية
 
-يجمع نظام SARP AI Pro بين عدة تقنيات برمجية لدعم تطوير التطبيقات، وأتمتة الإجراءات الإدارية، ومعالجة البيانات، وتطوير الحلول الرقمية الذكية.
+يجمع نظام سارب للذكاء الرقمي بين عدة تقنيات برمجية لدعم تطوير التطبيقات، وأتمتة الإجراءات الإدارية، ومعالجة البيانات، وتطوير الحلول الرقمية الذكية.
 
 ### لغات البرمجة
 
@@ -247,7 +247,7 @@ Python development is ongoing as part of the continuous evolution of SARP AI Pro
 - **C# (سي شارب):** تطوير التطبيقات، والتكامل البرمجي، وبناء الأدوات الرقمية المساندة.
 - **Python (بايثون):** مكوّن برمجي قيد التطوير المستمر، يركز على المعالجة الذكية، وأتمتة المهام، وتحليل البيانات.
 
-يتواصل تطوير مكوّنات Python ضمن مسيرة التطوير المستمر لنظام SARP AI Pro، وتختلف وظائف كل تقنية بحسب المكونات المنفذة وآليات التكامل بينها.
+يتواصل تطوير مكوّنات Python ضمن مسيرة التطوير المستمر لنظام سارب للذكاء الرقمي، وتختلف وظائف كل تقنية بحسب المكونات المنفذة وآليات التكامل بينها.
 
 ---
 
@@ -270,7 +270,7 @@ Python development is ongoing as part of the continuous evolution of SARP AI Pro
 
 This Wiki provides a central location for documenting SARP AI Pro, its capabilities, usage, technical implementation, and development history.
 
-تُعد هذه الموسوعة مرجعاً مركزياً لتوثيق نظام SARP AI Pro وإمكاناته وطريقة استخدامه وبنيته التقنية وسجل تطويره.
+تُعد هذه الموسوعة مرجعاً مركزياً لتوثيق نظام سارب للذكاء الرقمي وإمكاناته وطريقة استخدامه وبنيته التقنية وسجل تطويره.
 
 ## Documentation Pages | صفحات التوثيق
 
@@ -307,7 +307,7 @@ SARP AI Pro follows a continuous improvement approach focused on compatibility, 
 </p>
 
 <p align="center">
-  <strong>نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</strong>
+  <strong>سارب للذكاء الرقمي — نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</strong>
 </p>
 
 <p align="center">
@@ -328,7 +328,7 @@ SARP AI Pro follows a continuous improvement approach focused on compatibility, 
 </p>
 
 <p align="center">
-  <strong>سارب — من التسجيل التقليدي إلى الذكاء الرقمي.</strong>
+  <strong>سارب للذكاء الرقمي — من التسجيل التقليدي إلى الذكاء الرقمي.</strong>
   <br>
   <strong>SARP AI — From Traditional Registration to Digital Intelligence.</strong>
 </p>
