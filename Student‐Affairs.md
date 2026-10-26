@@ -1,14 +1,20 @@
 # 🎓 Student Affairs & Registration | شؤون الطلبة والتسجيل
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="SARP AI Pro Official Icon | الأيقونة الرسمية" width="120">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="الأيقونة الرسمية لسارب للذكاء الرقمي | SARP AI Pro Official Icon" width="120">
 </p>
 
-<h1 align="center">SARP AI Pro</h1>
-<h2 align="center">Student Affairs & Registration | شؤون الطلبة والتسجيل</h2>
+<h1 align="center">سارب للذكاء الرقمي</h1>
+<h2 align="center">SARP AI Pro</h2>
+<h3 align="center">Student Affairs & Registration | شؤون الطلبة والتسجيل</h3>
 <p align="center">
   <strong>Digital Intelligence System for Student Affairs &amp; Registration</strong><br>
   <strong>نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</strong>
+</p>
+
+<p align="center">
+  <strong>هو أول نظام ذكاء رقمي لإدارة شؤون الطلبة والتسجيل في التعليم العالي.</strong><br>
+  <strong>The first digital intelligence system for student affairs and registration in higher education.</strong>
 </p>
 
 ---
@@ -19,7 +25,7 @@
 SARP AI Pro is designed to support student affairs and registration work in higher education institutions. This page summarizes the student-related capabilities described in the available project documentation.
 
 ### العربية
-صُمّم نظام SARP AI Pro لدعم أعمال شؤون الطلبة والتسجيل في مؤسسات التعليم العالي. تلخّص هذه الصفحة الإمكانات المتعلقة بالطلبة والواردة في توثيق المشروع المتاح.
+صُمّم **سارب للذكاء الرقمي** لدعم أعمال شؤون الطلبة والتسجيل في مؤسسات التعليم العالي. تلخّص هذه الصفحة الإمكانات المتعلقة بالطلبة والواردة في توثيق المشروع المتاح.
 
 ---
 
@@ -39,7 +45,7 @@ The documented system scope includes managing student information and organizing
 The system is intended to support student-registration procedures and help organize registration-related information. The available documentation also mentions identifying accepted students who have not completed registration as a student-statistics use case.
 
 ### العربية
-يهدف النظام إلى دعم إجراءات تسجيل الطلبة والمساعدة في تنظيم المعلومات المرتبطة بالتسجيل. كما يذكر التوثيق المتاح تحديد الطلبة المقبولين الذين لم يستكملوا إجراءات التسجيل ضمن حالات استخدام إحصائيات الطلبة.
+يهدف **سارب للذكاء الرقمي** إلى دعم إجراءات تسجيل الطلبة والمساعدة في تنظيم المعلومات المرتبطة بالتسجيل. كما يذكر التوثيق المتاح تحديد الطلبة المقبولين الذين لم يستكملوا إجراءات التسجيل ضمن حالات استخدام إحصائيات الطلبة.
 
 ---
 
@@ -107,12 +113,12 @@ This page reflects capabilities described in the available project documentation
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="SARP AI Pro Official Logo | الشعار الرسمي" width="280">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="الشعار الرسمي لسارب للذكاء الرقمي | SARP AI Pro Official Logo" width="280">
 </p>
 
 <p align="center">
-  <strong>سارب — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
-  <strong>SARP AI — From Traditional Registration to Digital Intelligence.</strong>
+  <strong>سارب للذكاء الرقمي — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
+  <strong>SARP AI Pro — From Traditional Registration to Digital Intelligence.</strong>
 </p>
 
 <p align="center">© SARP AI Pro — All Rights Reserved | جميع الحقوق محفوظة</p>
