@@ -31,7 +31,7 @@ Digital Transformation • Digital Intelligence • Artificial Intelligence
 
 ## English
 
-SARP AI Pro is a digital intelligence system developed to modernize student affairs and registration management in higher education institutions.
+SARP AI Pro is the English name of the digital intelligence system for student affairs and registration in higher education. The project defines itself as the first digital intelligence system for managing student affairs and registration in higher education.
 
 The system combines administrative automation, intelligent algorithms, structured data processing, statistical analysis, and digital document management to improve the efficiency and organization of academic and administrative operations.
 
@@ -39,7 +39,7 @@ SARP AI Pro aims to transform traditional paper-based procedures into organized 
 
 ## العربية
 
-سارب للذكاء الرقمي هو نظام متخصص لإدارة شؤون الطلبة والتسجيل في مؤسسات التعليم العالي.
+سارب للذكاء الرقمي هو نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل في التعليم العالي، ويُعرّف المشروع نفسه بأنه أول نظام ذكاء رقمي لإدارة شؤون الطلبة والتسجيل في التعليم العالي.
 
 يجمع النظام بين الأتمتة الإدارية والخوارزميات الذكية ومعالجة البيانات والتحليل الإحصائي والإدارة الرقمية للوثائق، بهدف تطوير كفاءة العمل الأكاديمي والإداري وتحسين تنظيم المعلومات.
 
@@ -182,9 +182,9 @@ Supporting database creation, correction, organization, and consistency processi
 
 # 🔄 Digital Transformation | التحول الرقمي
 
-SARP AI Pro aims to reduce reliance on traditional paper-based procedures by supporting organized digital workflows and efficient information management.
+سارب للذكاء الرقمي (SARP AI Pro) aims to reduce reliance on traditional paper-based procedures by supporting organized digital workflows and efficient information management.
 
-يهدف SARP AI Pro إلى تقليل الاعتماد على الإجراءات الورقية التقليدية من خلال دعم سير العمل الرقمي المنظم وتحسين إدارة المعلومات.
+يهدف سارب للذكاء الرقمي إلى تقليل الاعتماد على الإجراءات الورقية التقليدية من خلال دعم سير العمل الرقمي المنظم وتحسين إدارة المعلومات.
 
 ## From Paper to Digital | من الورق إلى الرقمنة
 
@@ -211,11 +211,11 @@ The digital transformation vision includes organizing outgoing correspondence re
 
 Reliable student information is essential for academic and administrative operations.
 
-SARP AI Pro emphasizes structured data management, database organization, consistency checks, and controlled information processing.
+سارب للذكاء الرقمي (SARP AI Pro) emphasizes structured data management, database organization, consistency checks, and controlled information processing.
 
 تُعد موثوقية بيانات الطلبة عنصراً أساسياً في العمل الأكاديمي والإداري.
 
-يركز SARP AI Pro على تنظيم البيانات وقواعد المعلومات والتحقق من اتساقها ومعالجة المعلومات بطريقة منظمة.
+يركز سارب للذكاء الرقمي على تنظيم البيانات وقواعد المعلومات والتحقق من اتساقها ومعالجة المعلومات بطريقة منظمة.
 
 Security and data protection capabilities depend on the protection mechanisms actually implemented in the application and its operating environment.
 
@@ -239,7 +239,7 @@ Python development is ongoing as part of the continuous evolution of SARP AI Pro
 
 ## العربية
 
-يجمع نظام سارب للذكاء الرقمي بين عدة تقنيات برمجية لدعم تطوير التطبيقات، وأتمتة الإجراءات الإدارية، ومعالجة البيانات، وتطوير الحلول الرقمية الذكية.
+يجمع سارب للذكاء الرقمي بين عدة تقنيات برمجية لدعم تطوير التطبيقات، وأتمتة الإجراءات الإدارية، ومعالجة البيانات، وتطوير الحلول الرقمية الذكية.
 
 ### لغات البرمجة
 
@@ -292,7 +292,7 @@ This Wiki provides a central location for documenting SARP AI Pro, its capabilit
 
 SARP AI Pro follows a continuous improvement approach focused on compatibility, performance, data quality, usability, and the development of intelligent administrative capabilities.
 
-يعتمد SARP AI Pro نهج التطوير المستمر، مع التركيز على التوافق والأداء وجودة البيانات وسهولة الاستخدام وتطوير الإمكانات الإدارية الذكية.
+يعتمد سارب للذكاء الرقمي نهج التطوير المستمر، مع التركيز على التوافق والأداء وجودة البيانات وسهولة الاستخدام وتطوير الإمكانات الإدارية الذكية.
 
 ---
 
