@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="SARP AI Icon | أيقونة نظام سارب" width="120">
+<img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="الأيقونة الرسمية لسارب للذكاء الرقمي | SARP AI Pro Official Icon" width="120">
 
-# التحول الرقمي في التعليم العالي
-## Digital Transformation in Higher Education
+# سارب للذكاء الرقمي
+## Digital Transformation in Higher Education | التحول الرقمي في التعليم العالي
 
 **SARP AI Pro**
 
@@ -15,6 +15,9 @@ Digital Intelligence System for Student Affairs & Registration
 
 التحول الرقمي • الذكاء الرقمي • الذكاء الاصطناعي
 
+<p><strong>هو أول نظام ذكاء رقمي لإدارة شؤون الطلبة والتسجيل في التعليم العالي.</strong></p>
+<p><strong>The first digital intelligence system for student affairs and registration in higher education.</strong></p>
+
 </div>
 
 ---
@@ -23,7 +26,7 @@ Digital Intelligence System for Student Affairs & Registration
 
 ## 1. مقدمة
 
-يمثل **SARP AI Pro** خطوة نحو التحول الرقمي في إدارة شؤون الطلبة والتسجيل في مؤسسات التعليم العالي، من خلال تطوير أساليب العمل التقليدية والاستفادة من التقنيات الرقمية في تنظيم البيانات، وإنجاز الإجراءات، وإعداد التقارير، وإدارة الوثائق.
+يمثل **سارب للذكاء الرقمي (SARP AI Pro)** خطوة نحو التحول الرقمي في إدارة شؤون الطلبة والتسجيل في مؤسسات التعليم العالي، من خلال تطوير أساليب العمل التقليدية والاستفادة من التقنيات الرقمية في تنظيم البيانات، وإنجاز الإجراءات، وإعداد التقارير، وإدارة الوثائق.
 
 تتمثل رؤية النظام في الانتقال من الاعتماد على الإجراءات الورقية والعمل اليدوي إلى بيئة عمل رقمية أكثر تنظيمًا وسرعة وكفاءة.
 
@@ -65,13 +68,13 @@ Digital Intelligence System for Student Affairs & Registration
 
 لا يقتصر التحول الرقمي على تحويل المعلومات من الورق إلى الحاسوب، بل يشمل أيضًا تطوير طريقة تنظيم البيانات والاستفادة منها في إنجاز الأعمال الإدارية.
 
-يركز SARP AI Pro على دعم إدارة البيانات وتحسين تنظيمها والاستفادة من المعلومات المتاحة في الإجراءات والتقارير التي يدعمها النظام.
+يركز **سارب للذكاء الرقمي (SARP AI Pro)** على دعم إدارة البيانات وتحسين تنظيمها والاستفادة من المعلومات المتاحة في الإجراءات والتقارير التي يدعمها النظام.
 
 ## 5. رؤية مستقبلية
 
 تتمثل الرؤية في مواصلة تطوير بيئة عمل رقمية تخدم مؤسسات التعليم العالي، وتدعم تحديث الإجراءات الإدارية، وتحسين إدارة المعلومات، وتعزيز الاعتماد على البيانات الرقمية.
 
-**SARP AI Pro — من الإجراءات التقليدية إلى الإدارة الرقمية.**
+**سارب للذكاء الرقمي — من الإجراءات التقليدية إلى الإدارة الرقمية.**
 
 ---
 
@@ -121,7 +124,7 @@ This direction includes:
 
 Digital transformation is not limited to transferring information from paper to computers. It also involves improving how information is organized and used to support administrative work.
 
-SARP AI Pro focuses on supporting data management, improving data organization, and using available information in the procedures and reports supported by the system.
+**SARP AI Pro** focuses on supporting data management, improving data organization, and using available information in the procedures and reports supported by the system.
 
 ## 5. Future Vision
 
@@ -133,9 +136,9 @@ The vision is to continue developing a digital working environment for higher ed
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="SARP AI Logo" width="220">
+<img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="الشعار الرسمي لسارب للذكاء الرقمي | SARP AI Pro Official Logo" width="220">
 
-**SARP AI Pro**
+**سارب للذكاء الرقمي — SARP AI Pro**
 
 نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل
 
