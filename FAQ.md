@@ -1,25 +1,31 @@
 # ❓ Frequently Asked Questions | الأسئلة الشائعة
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="SARP AI Pro Official Icon | الأيقونة الرسمية" width="120">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="الأيقونة الرسمية لسارب للذكاء الرقمي | SARP AI Pro Official Icon" width="120">
 </p>
 
-<h1 align="center">SARP AI Pro</h1>
-<h2 align="center">Frequently Asked Questions | الأسئلة الشائعة</h2>
+<h1 align="center">سارب للذكاء الرقمي</h1>
+<h2 align="center">SARP AI Pro</h2>
+<h3 align="center">Frequently Asked Questions | الأسئلة الشائعة</h3>
 <p align="center">
   <strong>Digital Intelligence System for Student Affairs &amp; Registration</strong><br>
   <strong>نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</strong>
 </p>
 
+<p align="center">
+  <strong>هو أول نظام ذكاء رقمي لإدارة شؤون الطلبة والتسجيل في التعليم العالي.</strong><br>
+  <strong>The first digital intelligence system for student affairs and registration in higher education.</strong>
+</p>
+
 ---
 
-## 1. What is SARP AI Pro? | ما هو نظام SARP AI Pro؟
+## 1. What is SARP AI Pro? | ما هو نظام سارب للذكاء الرقمي؟
 
 ### English
 SARP AI Pro is described as a digital intelligence system for student affairs and registration in higher education institutions.
 
 ### العربية
-يُعرّف SARP AI Pro بأنه نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل في مؤسسات التعليم العالي.
+يُعرّف **سارب للذكاء الرقمي (SARP AI Pro)** بأنه نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل في مؤسسات التعليم العالي.
 
 ---
 
@@ -83,7 +89,7 @@ For more information, see **AI Algorithms | الخوارزميات الذكية*
 
 ### العربية
 
-يستخدم نظام SARP AI Pro خوارزميات ذكية وتقنيات للذكاء الاصطناعي لدعم أعمال شؤون الطلبة والتسجيل ومعالجة البيانات والإجراءات الإدارية. وتشمل المحاور الموثقة للخوارزميات والذكاء الاصطناعي ما يأتي:
+يستخدم **سارب للذكاء الرقمي (SARP AI Pro)** خوارزميات ذكية وتقنيات للذكاء الاصطناعي لدعم أعمال شؤون الطلبة والتسجيل ومعالجة البيانات والإجراءات الإدارية. وتشمل المحاور الموثقة للخوارزميات والذكاء الاصطناعي ما يأتي:
 
 1. **خوارزميات البحث:** للبحث عن المعلومات والسجلات المطلوبة واسترجاعها.
 2. **خوارزميات التصنيف والتنبؤ:** لتنظيم البيانات ضمن فئات ودعم التنبؤ بالنتائج.
@@ -143,7 +149,7 @@ Use the Issues page in the official GitHub repository to report a technical prob
 Visit the official SARP AI Pro Wiki for system information, documented capabilities, and related guidance.
 
 ### العربية
-زر الويكي الرسمي لنظام SARP AI Pro للاطلاع على معلومات النظام وإمكاناته الموثقة والإرشادات ذات الصلة.
+زر الويكي الرسمي لنظام **سارب للذكاء الرقمي (SARP AI Pro)** للاطلاع على معلومات النظام وإمكاناته الموثقة والإرشادات ذات الصلة.
 
 **Official Wiki | الويكي الرسمي:** https://github.com/CiH99ITSecurity/SARP-AI/wiki
 
@@ -160,12 +166,12 @@ If your question is not answered here, review the official documentation or cont
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="SARP AI Pro Official Logo | الشعار الرسمي" width="280">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="الشعار الرسمي لسارب للذكاء الرقمي | SARP AI Pro Official Logo" width="280">
 </p>
 
 <p align="center">
-  <strong>سارب — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
-  <strong>SARP AI — From Traditional Registration to Digital Intelligence.</strong>
+  <strong>سارب للذكاء الرقمي — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
+  <strong>SARP AI Pro — From Traditional Registration to Digital Intelligence.</strong>
 </p>
 
 <p align="center">© SARP AI Pro — All Rights Reserved | جميع الحقوق محفوظة</p>
