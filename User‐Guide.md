@@ -1,14 +1,20 @@
 # 📘 User Guide | دليل الاستخدام
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="SARP AI Pro Official Icon | الأيقونة الرسمية" width="120">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="الأيقونة الرسمية لسارب للذكاء الرقمي | SARP AI Pro Official Icon" width="120">
 </p>
 
-<h1 align="center">SARP AI Pro</h1>
-<h2 align="center">User Guide | دليل الاستخدام</h2>
+<h1 align="center">سارب للذكاء الرقمي</h1>
+<h2 align="center">SARP AI Pro</h2>
+<h3 align="center">User Guide | دليل الاستخدام</h3>
 <p align="center">
   <strong>Digital Intelligence System for Student Affairs &amp; Registration</strong><br>
   <strong>نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</strong>
+</p>
+
+<p align="center">
+  <strong>هو أول نظام ذكاء رقمي لإدارة شؤون الطلبة والتسجيل في التعليم العالي.</strong><br>
+  <strong>The first digital intelligence system for student affairs and registration in higher education.</strong>
 </p>
 
 ---
@@ -19,7 +25,7 @@
 This page provides general guidance for finding the available user instructions and using them as the reference for SARP AI Pro workflows. Detailed operating steps should be added only after they have been confirmed from the application, official videos, or other project documentation.
 
 ### العربية
-توفّر هذه الصفحة إرشادات عامة للوصول إلى تعليمات الاستخدام المتاحة واعتمادها مرجعًا لإجراءات نظام SARP AI Pro. وينبغي إضافة خطوات التشغيل التفصيلية بعد التحقق منها من البرنامج أو الفيديوهات الرسمية أو وثائق المشروع الأخرى.
+توفّر هذه الصفحة إرشادات عامة للوصول إلى تعليمات الاستخدام المتاحة واعتمادها مرجعًا لإجراءات **سارب للذكاء الرقمي**. وينبغي إضافة خطوات التشغيل التفصيلية بعد التحقق منها من البرنامج أو الفيديوهات الرسمية أو وثائق المشروع الأخرى.
 
 ---
 
@@ -35,7 +41,7 @@ Before using the system, review the available videos and instructions published 
 These resources are provided as starting points. Consult the relevant video or instructions for the task you need to perform.
 
 ### العربية
-قبل استخدام النظام، راجع الفيديوهات والإرشادات المتاحة الخاصة بـ SARP AI Pro:
+قبل استخدام النظام، راجع الفيديوهات والإرشادات المتاحة الخاصة بـ **سارب للذكاء الرقمي (SARP AI Pro)**:
 
 - [فيديو التثبيت الأول](https://www.youtube.com/watch?v=jN2BUSWZhRY)
 - [فيديو التثبيت الثاني](https://youtu.be/5fMlJIVczOY?feature=shared)
@@ -138,12 +144,12 @@ This is a general guide based on the currently available project documentation. 
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="SARP AI Pro Official Logo | الشعار الرسمي" width="280">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="الشعار الرسمي لسارب للذكاء الرقمي | SARP AI Pro Official Logo" width="280">
 </p>
 
 <p align="center">
-  <strong>سارب — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
-  <strong>SARP AI — From Traditional Registration to Digital Intelligence.</strong>
+  <strong>سارب للذكاء الرقمي — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
+  <strong>SARP AI Pro — From Traditional Registration to Digital Intelligence.</strong>
 </p>
 
 <p align="center">© SARP AI Pro — All Rights Reserved | جميع الحقوق محفوظة</p>
