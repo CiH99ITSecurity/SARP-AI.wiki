@@ -1,14 +1,20 @@
 # 🛠️ Installation & Setup | التثبيت والإعداد
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="SARP AI Pro Official Icon | الأيقونة الرسمية" width="120">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="الأيقونة الرسمية لسارب للذكاء الرقمي | SARP AI Pro Official Icon" width="120">
 </p>
 
-<h1 align="center">SARP AI Pro</h1>
-<h2 align="center">Installation & Setup | التثبيت والإعداد</h2>
+<h1 align="center">سارب للذكاء الرقمي</h1>
+<h2 align="center">SARP AI Pro</h2>
+<h3 align="center">Installation & Setup | التثبيت والإعداد</h3>
 <p align="center">
   <strong>Digital Intelligence System for Student Affairs &amp; Registration</strong><br>
   <strong>نظام الذكاء الرقمي لإدارة شؤون الطلبة والتسجيل</strong>
+</p>
+
+<p align="center">
+  <strong>هو أول نظام ذكاء رقمي لإدارة شؤون الطلبة والتسجيل في التعليم العالي.</strong><br>
+  <strong>The first digital intelligence system for student affairs and registration in higher education.</strong>
 </p>
 
 ---
@@ -19,7 +25,7 @@
 This page provides the documented starting points for obtaining and preparing SARP AI Pro. Review the release notes and the instructions included with the downloaded release before installing.
 
 ### العربية
-توضح هذه الصفحة نقاط البداية الموثقة للحصول على نظام SARP AI Pro وتجهيزه. يُرجى مراجعة ملاحظات الإصدار والتعليمات المرفقة مع الملفات التي يتم تنزيلها قبل التثبيت.
+توضح هذه الصفحة نقاط البداية الموثقة للحصول على **سارب للذكاء الرقمي** وتجهيزه. يُرجى مراجعة ملاحظات الإصدار والتعليمات المرفقة مع الملفات التي يتم تنزيلها قبل التثبيت.
 
 ---
 
@@ -33,7 +39,7 @@ This page provides the documented starting points for obtaining and preparing SA
 **Official release:** https://github.com/CiH99ITSecurity/SARP-AI/releases/tag/SARP_AI_Pro_v26_6_6_6
 
 ### العربية
-1. افتح صفحة إصدار SARP AI Pro الرسمية.
+1. افتح صفحة إصدار **سارب للذكاء الرقمي (SARP AI Pro)** الرسمية.
 2. راجع وصف الإصدار والملفات المتاحة ضمنه.
 3. نزّل ملف التثبيت المرفق بالإصدار.
 
@@ -138,12 +144,12 @@ This page links to the official release and available guidance. It does not assu
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="SARP AI Pro Official Logo | الشعار الرسمي" width="280">
+  <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_LOGO.png" alt="الشعار الرسمي لسارب للذكاء الرقمي | SARP AI Pro Official Logo" width="280">
 </p>
 
 <p align="center">
-  <strong>سارب — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
-  <strong>SARP AI — From Traditional Registration to Digital Intelligence.</strong>
+  <strong>سارب للذكاء الرقمي — من التسجيل التقليدي إلى الذكاء الرقمي.</strong><br>
+  <strong>SARP AI Pro — From Traditional Registration to Digital Intelligence.</strong>
 </p>
 
 <p align="center">© SARP AI Pro — All Rights Reserved | جميع الحقوق محفوظة</p>
