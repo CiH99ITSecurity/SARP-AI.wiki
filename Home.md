@@ -1,6 +1,8 @@
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/CiH99ITSecurity/SARP-AI/main/SARP_AI_ICON.png" alt="أيقونة نظام سارب | SARP AI Icon" width="140">
+  <br>
+<img src="SARP_AI_Logo.webp" alt="SARP AI Pro Logo" width="500">
 
 <h1>سارب للذكاء الرقمي</h1>
 
