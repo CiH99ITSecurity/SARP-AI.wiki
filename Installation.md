@@ -52,14 +52,14 @@ This page provides the documented starting points for obtaining and preparing SA
 ### English
 Review the available installation videos and instructions before starting the setup process:
 
-1. [Installation Video 1](https://www.youtube.com/watch?v=jN2BUSWZhRY)
+1. [Installation Video 1](https://www.youtube.com/playlist?list=PLARYKQV3Tg90)
 2. [Installation Video 2](https://youtu.be/5fMlJIVczOY?feature=shared)
 3. [SARP AI Pro Video Playlist](https://www.youtube.com/playlist?list=PLijG1jBpJM-D8owNAwFrX8pi98V1O50Kd)
 
 ### العربية
 يُفضّل الاطلاع على فيديوهات التثبيت والإرشادات المتاحة قبل البدء:
 
-1. [فيديو التثبيت الأول](https://www.youtube.com/watch?v=jN2BUSWZhRY)
+1. [فيديو التثبيت الأول](https://www.youtube.com/playlist?list=PLARYKQV3Tg90)
 2. [فيديو التثبيت الثاني](https://youtu.be/5fMlJIVczOY?feature=shared)
 3. [قائمة فيديوهات نظام سارب](https://www.youtube.com/playlist?list=PLijG1jBpJM-D8owNAwFrX8pi98V1O50Kd)
 
